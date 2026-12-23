@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>خالد الرايقي</title>
+<link rel="alternate" hreflang="ar" href="https://rqi6.github.io/khaled-alrayqi/">
+<link rel="alternate" hreflang="en" href="https://rqi6.github.io/khaled-alrayqi/en.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <style>
@@ -80,6 +82,7 @@ if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduc
 .topbar{display:flex;justify-content:flex-end;align-items:flex-start;gap:16px;padding:28px max(5vw,16px) 0;max-width:1340px;margin:0 auto}
 .logo{flex:none;width:56px;height:56px;background:#e3c547;color:#0e1018;display:grid;place-items:center;font:700 30px/1 "Alexandria",sans-serif;text-decoration:none}
 .topbar a.logo{color:#0e1018 !important}
+.lang{height:56px;padding:0 20px;display:flex;align-items:center;border:1px solid var(--line);border-radius:28px;font-weight:500;text-decoration:none}.topbar a.lang{color:var(--ink)}
 .hero2{position:relative;overflow:hidden;padding:clamp(48px,8vw,120px) max(5vw,16px) 0;max-width:1340px;margin:0 auto}
 .hero2 h1{font-size:clamp(48px,9vw,128px);line-height:1.25;font-weight:700;font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0}
 .hero2 h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.34em;margin-bottom:-.26em}
@@ -99,6 +102,7 @@ if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduc
 @media(max-width:760px){.fact{margin-inline-end:28px}}
 </style>
 <div class="topbar">
+ <a class="lang" href="en.html" hreflang="en" lang="en">English</a>
  <a class="logo" href="#" aria-label="خالد الرايقي، أعلى الصفحة">خ</a>
 </div>
 <header class="hero2">
@@ -628,7 +632,15 @@ footer{padding:18px max(5vw,16px);font-size:14px;color:var(--soft);text-align:ce
   <a href="https://www.linkedin.com/in/khaled-alrayqi"><small>لينكدإن</small><b class="en">in/khaled-alrayqi</b><i>←</i></a>
  </div>
 </div></section>
-<footer>خالد الرايقي · <span class="en">Khaled Al-Rayqi</span> · 2026</footer>
+<footer>خالد الرايقي · <span class="en">Khaled Al-Rayqi</span> · 2026<span id="vc" hidden></span></footer>
+<script>
+/* visit counter: one hit per browser session, no cookies. Opening the page once with ?me marks this device as the owner's: it stops counting and shows the total. */
+(function(){var K='/rq7a587d/e98967cceb',U='https://abacus.jasoncameron.dev',o={referrerPolicy:'no-referrer'};
+if(location.hostname!=='rqi6.github.io')return;
+if(/[?&]me\b/.test(location.search))localStorage.setItem('me','1');
+if(localStorage.getItem('me')){fetch(U+'/get'+K,o).then(function(r){return r.ok?r.json():{value:0}}).then(function(d){var e=document.getElementById('vc');e.textContent=' · '+'عدد الزيارات: '+d.value;e.hidden=false}).catch(function(){});return}
+if(!sessionStorage.getItem('v')&&!navigator.webdriver){sessionStorage.setItem('v','1');fetch(U+'/hit'+K,o).catch(function(){})}})();
+</script>
 
 <script>
 {
@@ -728,6 +740,7 @@ addEventListener('hashchange',byHash);byHash();}
   <span class="gavail"><b></b>متاح للعمل 2027</span>
   <a href="mailto:khaled.alrayqi1@gmail.com">khaled.alrayqi1@gmail.com</a>
   <a href="https://www.linkedin.com/in/khaled-alrayqi">LinkedIn</a>
+  <a href="en.html" hreflang="en" lang="en">English</a>
  </div>
 </nav>
 <style>
@@ -951,7 +964,7 @@ new IntersectionObserver(function(es){es.forEach(function(e){r.classList.toggle(
 #cases .vy li a{color:var(--ink)}
 #study{background:var(--bg);border-top:0}
 #flow{background:var(--bg);border-top:0}
-footer{background:var(--bg)}
+footer{background:var(--bg);padding-top:40px}
 /* the intro's own wave as the seam between bands */
 #experience,#flow,#skills,#cases,#study,#contact,footer{position:relative;margin-top:48px}
 #experience::before,#flow::before,#skills::before,#cases::before,#study::before,#contact::before,footer::before{content:"";position:absolute;left:0;right:0;top:-40px;height:70px;background:inherit;-webkit-mask-image:var(--w6);mask-image:var(--w6);-webkit-mask-size:600px 70px;mask-size:600px 70px;-webkit-mask-repeat:repeat-x;mask-repeat:repeat-x;pointer-events:none;z-index:2;animation:wse 40s linear infinite}

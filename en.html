@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaled Al-Rayqi</title>
+<link rel="alternate" hreflang="ar" href="https://rqi6.github.io/khaled-alrayqi/">
+<link rel="alternate" hreflang="en" href="https://rqi6.github.io/khaled-alrayqi/en.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+
+
+:root{color-scheme:light dark;--bg:light-dark(#ebe8e2,#0e1018);--ink:light-dark(#141414,#ebe8e2);--soft:light-dark(#4a463f,#aeb2bd);--sea:light-dark(#0e1018,#141725);--sea2:light-dark(#dcd7ce,#161a28);--g:light-dark(#6b5609,#e3c547);--gl:light-dark(#b99d2c,#e3c547);--gf:#e3c547;--c:var(--g);--red:var(--g);--green:var(--g);--blue:var(--g);--ochre:var(--ink);--line:light-dark(#cfc9be,#272c3c);--card:light-dark(#f4f2ee,#131624)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance;font-family:"Alexandria","IBM Plex Sans Arabic",sans-serif}
+a{color:var(--sea)}:root[data-theme=dark] a{color:var(--ink)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:var(--ink)}}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.scroll{overflow-x:auto}
+.en{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+
+html.lock,html.lock body{overflow:hidden;height:100%}
+#liq,#cl,#nm,#cnt,#nc{display:none}
+.pl #liq,.pl #cl,.pl #cnt,.pl #nc{display:block}.pl #nm{display:flex}.pl.in #nc{display:none}
+#nc{position:fixed;inset:0;z-index:9000;background:#0e1018}
+#liq{position:fixed;z-index:9010;left:0;right:0;top:0;height:calc(100% + 70px);pointer-events:none;will-change:transform}
+#liq i{position:absolute;left:0;right:0;top:0;height:70px;background:repeat-x 0 0/600px 70px;animation:isl 5s linear infinite}
+#liq .b{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 70'%3E%3Cpath fill='%23b99d2c' d='M0 38C100 6 200 6 300 38S500 70 600 38V70H0Z'/%3E%3C/svg%3E");animation-duration:7s;animation-direction:reverse;top:-9px}
+#liq .f{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 70'%3E%3Cpath fill='%23e3c547' d='M0 38C100 6 200 6 300 38S500 70 600 38V70H0Z'/%3E%3C/svg%3E")}
+#liq u{position:absolute;left:0;right:0;top:69px;bottom:0;background:#e3c547}
+@keyframes isl{to{background-position-x:600px}}
+#cl{position:fixed;z-index:9020;inset:0;visibility:hidden;pointer-events:none}
+#cl b{position:absolute;top:0;bottom:0;width:50.2%;background:#e3c547;transition:transform .95s cubic-bezier(.77,0,.18,1)}
+#cl b:first-child{left:0}#cl b:last-child{right:0}
+#cl b i{position:absolute;top:0;bottom:0;width:70px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 600'%3E%3Cpath fill='%23e3c547' d='M0 0H38C6 100 70 200 38 300S70 500 38 600H0Z'/%3E%3C/svg%3E") 0 0/70px 600px repeat-y;animation:ivs 3.6s linear infinite}
+#cl b:first-child i{right:-69px}#cl b:last-child i{left:-69px;transform:scaleX(-1);animation-duration:4.7s;animation-direction:reverse}
+@keyframes ivs{to{background-position-y:600px}}
+#cl.open b:first-child{transform:translateX(-101%)}#cl.open b:last-child{transform:translateX(101%)}
+#cnt{position:fixed;z-index:9030;left:4vw;top:2vh;direction:ltr;color:#ebe8e2;pointer-events:none;transition:opacity .3s}
+#cnt.x{opacity:0}#cnt.ink{color:#141414}
+#n{display:inline-block;font:700 clamp(64px,15vw,190px)/1 "Alexandria",sans-serif;letter-spacing:-.04em}
+#cnt small{font-size:clamp(18px,4vw,50px);margin-left:.15em;opacity:.7}
+#bar{position:fixed;z-index:9030;left:0;right:0;top:0;height:3px;background:currentColor;transform:scaleX(0);transform-origin:right}
+#nm{position:fixed;z-index:9040;inset:0;align-items:center;justify-content:center;pointer-events:none;color:#ebe8e2;text-shadow:0 2px 24px #0e1018cc;transition:color .5s,text-shadow .5s}
+#nm.ink{color:#141414;text-shadow:none}
+#nmi{display:flex;gap:.28em;font:700 clamp(50px,14vw,180px)/1.5 "IBM Plex Sans Arabic",sans-serif;white-space:nowrap}
+#nm .w{display:block;clip-path:inset(0 0 -.35em 0);transform-origin:0 0;transition:transform .95s cubic-bezier(.77,0,.18,1)}
+#nm .w i{display:block;font-style:normal;padding-bottom:.28em;transform:translateY(120%);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+#nm .w.on i{transform:none}
+.iv .hero2 h1 .w>span{animation:none}
+.pl:not(.dn) .hero2 h1{visibility:hidden}
+.pl .topbar,.pl .hero2 .role,.pl .hero2 .who,.pl .hero2 .cta,.pl .hero2 .facts{opacity:0;transform:translateY(14px)}
+.pl.in .topbar,.pl.in .hero2 .role,.pl.in .hero2 .who,.pl.in .hero2 .cta,.pl.in .hero2 .facts{opacity:1;transform:none;transition:opacity .7s var(--d,.9s),transform .7s var(--d,.9s)}
+.pl.in .hero2 .who{--d:1.05s}.pl.in .hero2 .cta{--d:1.15s}.pl.in .hero2 .facts{--d:1.25s}
+</style>
+<script>
+(function(){var R=document.documentElement;
+if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){R.classList.add('pl','lock','iv');sessionStorage.setItem('intro','1')}})();
+</script>
+<div id="nc" aria-hidden="true"></div>
+<div id="liq" aria-hidden="true"><i class="b"></i><i class="f"></i><u></u></div>
+<div id="cl" aria-hidden="true"><b><i></i></b><b><i></i></b></div>
+<div id="cnt" aria-hidden="true"><span id="n">0</span><small>%</small></div><div id="bar" aria-hidden="true"></div>
+<div id="nm" aria-hidden="true"><div id="nmi"><span class="w"><i>Khaled</i></span><span class="w"><i>Al-Rayqi</i></span></div></div>
+
+
+<style>
+.topbar{display:flex;justify-content:flex-end;align-items:flex-start;gap:16px;padding:28px max(5vw,16px) 0;max-width:1340px;margin:0 auto}
+.logo{flex:none;width:56px;height:56px;background:#e3c547;color:#0e1018;display:grid;place-items:center;font:700 30px/1 "Alexandria",sans-serif;text-decoration:none}
+.topbar a.logo{color:#0e1018 !important}
+.lang{height:56px;padding:0 20px;display:flex;align-items:center;border:1px solid var(--line);border-radius:28px;font-weight:500;text-decoration:none}.topbar a.lang{color:var(--ink)}
+.hero2{position:relative;overflow:hidden;padding:clamp(48px,8vw,120px) max(5vw,16px) 0;max-width:1340px;margin:0 auto}
+.hero2 h1{font-size:clamp(48px,9vw,128px);line-height:1.25;font-weight:700;font-family:"IBM Plex Sans Arabic",sans-serif;letter-spacing:0}
+.hero2 h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.34em;margin-bottom:-.26em}
+.hero2 h1 .w>span{display:inline-block;animation:wup 1s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+@keyframes wup{from{transform:translateY(105%)}}
+.role{margin:14px 0 0;font:600 clamp(17px,2vw,24px)/1.5 "Alexandria",sans-serif;color:var(--ink)}
+.who{margin:22px 0 0;font-size:clamp(16px,1.6vw,19px);color:var(--soft);max-width:60ch}
+.who b{color:var(--ink)}
+.who .en{white-space:normal}
+.cta{display:flex;flex-wrap:wrap;gap:6px;margin-top:28px}
+.cta a{min-height:52px;padding:0 22px;display:flex;align-items:center;text-decoration:none;color:var(--ink);font-size:16px}
+.cta a.main{border:1px solid var(--line);border-radius:26px}.cta a.main:first-child{background:var(--gf);border-color:var(--gf);color:#0e1018}
+.facts{display:flex;flex-wrap:wrap;margin-top:32px;border-block:1px solid var(--line)}
+.fact{padding:14px 0;margin-inline-end:44px}
+.fact strong{display:block;font:700 clamp(24px,2.6vw,32px)/1.15 "Alexandria",sans-serif;color:var(--g)}
+.fact span{font-size:13.5px;color:var(--soft)}
+@media(max-width:760px){.fact{margin-inline-end:28px}}
+</style>
+<div class="topbar">
+ <a class="lang" href="index.html" hreflang="ar" lang="ar">العربية</a>
+ <a class="logo" href="#" aria-label="Khaled Al-Rayqi, top of page">K</a>
+</div>
+<header class="hero2">
+ <h1 id="hname">Khaled Al-Rayqi</h1>
+ <p class="role">Supply Chain Management and Maritime Business student · King Abdulaziz University</p>
+ <p class="who">I trained in procurement and supplier negotiation at GO Telecom, and in receiving and warehouse organization at JAFTO. I like work whose results show in numbers: lower cost, less time and fewer errors.</p>
+ <div class="cta"><a class="main" href="https://www.linkedin.com/in/khaled-alrayqi"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="margin-inline-end:8px"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg>LinkedIn</a><a class="main" href="mailto:khaled.alrayqi1@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="margin-inline-end:8px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="en">khaled.alrayqi1@gmail.com</span></a><a class="main" href="cv/Khaled_AlRayqi_CV.pdf" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-inline-end:8px"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download CV</a><a href="#experience">Experience</a></div>
+ <div class="facts">
+  <div class="fact"><strong class="en">4.28 / 5</strong><span>GPA</span></div>
+  <div class="fact"><strong>2</strong><span>Supply chain co-ops</span></div>
+  <div class="fact"><strong class="en">2027</strong><span>Expected graduation</span></div>
+ </div>
+</header>
+
+<style>
+#experience{background:var(--sea);color:#fff}
+#experience h2{color:#fff;font-size:clamp(32px,4.4vw,52px)}
+.job h3{font-size:clamp(24px,2.6vw,30px) !important}
+.kpis{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 16px;padding:12px 0;border-block:1px solid rgba(255,255,255,.18)}
+.kpis div{display:flex;flex-direction:column}
+.kpis b{font:700 clamp(26px,3vw,36px)/1.1 "Alexandria",sans-serif;color:#e3c547}
+.kpis span{font-size:14px;color:#d6d1c7}
+#experience li strong{color:#e3c547;font-weight:700}
+.jobs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.job{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:20px 22px}
+.job h3{font-size:21px}
+.job .meta{color:#cfe3ea;font-size:15px;margin:4px 0 10px}
+.job ul{margin:0;padding-inline-start:20px}
+.job li{margin-bottom:4px}
+@media(max-width:760px){.jobs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+ <h2>Experience</h2>
+ <div class="jobs">
+  <article class="job">
+   <h3><span class="en">GO Telecom</span></h3>
+   <div class="meta">Co-op trainee, Supply Chain Management · Riyadh · June – September 2026</div>
+   <div class="kpis"><div><b class="en">10–15%</b><span>Negotiated savings on most requests</span></div><div><b class="en">~40</b><span>Purchase requests</span></div></div>
+   <ul>
+    <li>Negotiated prices, lead times and payment terms with local suppliers: <strong>10–15% savings</strong> on most requests, and deferred payment of up to 90 days</li>
+    <li>Processed <strong>about 40 purchase requests</strong>, from RFQ to issuing the purchase order</li>
+    <li>Followed imported shipments with the supplier and customs broker until receipt at the warehouse</li>
+    <li>Tracked shipment timelines and coordinated with logistics teams on import and export operations</li>
+    <li>Tracked manifests and customs declarations on the Fasah platform, and SABER requirements</li>
+   </ul>
+  </article>
+  <article class="job">
+   <h3><span class="en">JAFTO</span></h3>
+   <div class="meta">Co-op trainee, Warehousing and Procurement · Jeddah · November 2026 – present</div>
+   <div class="kpis"><div><b>5S</b><span>Warehouse improvement project</span></div></div>
+   <ul>
+    <li>Taking part in a warehouse improvement project using <strong>5S</strong></li>
+    <li>Receiving orders and matching them against the PO, invoice and delivery note</li>
+    <li>Documenting receipts, recording items in the system, then issuing them</li>
+    <li>Requesting quotations from at least 3 suppliers and comparing them</li>
+   </ul>
+  </article>
+ </div>
+</div></section>
+
+<style>
+#flow{border-top:1px solid var(--line)}
+.lead2{color:var(--soft);margin:0 0 20px;max-width:64ch}
+.kick{display:block;font-size:14px;letter-spacing:.02em;color:var(--soft);margin:0 0 6px}#experience .kick,#contact .kick{color:rgba(255,255,255,.7)}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;position:relative}
+.route::before{content:"";position:absolute;top:22px;inset-inline:4%;height:4px;background:var(--line);border-radius:2px}
+.route li{position:relative;text-align:center;padding:0 4px}
+.route a{display:block;text-decoration:none;color:var(--ink)}
+.route .dot{width:48px;height:48px;margin:0 auto 8px;border-radius:50%;background:var(--bg);border:3px solid var(--g);display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--g);position:relative;isolation:isolate;overflow:hidden}
+.route .dot::before{content:"";position:absolute;inset:-10px 0 0 0;z-index:-1;background:var(--gf);transform:translateY(100%);-webkit-mask-image:var(--wf),linear-gradient(#000,#000);mask-image:var(--wf),linear-gradient(#000,#000);-webkit-mask-size:24px 8px,100% calc(100% - 7px);mask-size:24px 8px,100% calc(100% - 7px);-webkit-mask-position:0 0,0 7px;mask-position:0 0,0 7px;-webkit-mask-repeat:repeat-x,no-repeat;mask-repeat:repeat-x,no-repeat}
+.route li{z-index:1}
+.route::after{content:"";position:absolute;top:22px;inset-inline:4%;height:4px;background:var(--gl);border-radius:2px;transform:scaleX(0);transform-origin:100% 50%}
+.route.run::after{animation:rln 16s linear infinite}
+.route a:hover .dot::before,.route a:focus-visible .dot::before{transform:translateY(0)!important}
+.route a:hover .dot,.route a:focus-visible .dot{color:#0e1018!important}
+.mo .route.run::after,.mo .route.run .dot,.mo .route.run .dot::before{animation:none!important}
+@keyframes rf0{0%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}4.375%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd0{0%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}2.188%{transform:scale(1.14)}4.375%{color:#0e1018}8.75%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(1) .dot{animation:rd0 16.0s infinite}.route.run li:nth-child(1) .dot::before{animation:rf0 16.0s infinite}
+@keyframes rf1{0%,8.75%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}13.125%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd1{0%,8.75%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}10.938%{transform:scale(1.14)}13.125%{color:#0e1018}17.5%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(2) .dot{animation:rd1 16.0s infinite}.route.run li:nth-child(2) .dot::before{animation:rf1 16.0s infinite}
+@keyframes rf2{0%,17.5%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}21.875%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd2{0%,17.5%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}19.688%{transform:scale(1.14)}21.875%{color:#0e1018}26.25%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(3) .dot{animation:rd2 16.0s infinite}.route.run li:nth-child(3) .dot::before{animation:rf2 16.0s infinite}
+@keyframes rf3{0%,26.25%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}30.625%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd3{0%,26.25%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}28.437%{transform:scale(1.14)}30.625%{color:#0e1018}35%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(4) .dot{animation:rd3 16.0s infinite}.route.run li:nth-child(4) .dot::before{animation:rf3 16.0s infinite}
+@keyframes rf4{0%,35%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}39.375%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd4{0%,35%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}37.187%{transform:scale(1.14)}39.375%{color:#0e1018}43.75%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(5) .dot{animation:rd4 16.0s infinite}.route.run li:nth-child(5) .dot::before{animation:rf4 16.0s infinite}
+@keyframes rf5{0%,43.75%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}48.125%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd5{0%,43.75%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}45.938%{transform:scale(1.14)}48.125%{color:#0e1018}52.5%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(6) .dot{animation:rd5 16.0s infinite}.route.run li:nth-child(6) .dot::before{animation:rf5 16.0s infinite}
+@keyframes rf6{0%,52.5%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}56.875%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd6{0%,52.5%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}54.687%{transform:scale(1.14)}56.875%{color:#0e1018}61.25%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(7) .dot{animation:rd6 16.0s infinite}.route.run li:nth-child(7) .dot::before{animation:rf6 16.0s infinite}
+@keyframes rf7{0%,61.25%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}65.625%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd7{0%,61.25%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}63.437%{transform:scale(1.14)}65.625%{color:#0e1018}70%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(8) .dot{animation:rd7 16.0s infinite}.route.run li:nth-child(8) .dot::before{animation:rf7 16.0s infinite}
+@keyframes rf8{0%,70%{transform:translateY(100%);animation-timing-function:cubic-bezier(.45,0,.2,1)}74.375%,88.75%{transform:translateY(0);animation-timing-function:linear}88.75%{animation-timing-function:ease-in-out}95.625%,100%{transform:translateY(100%)}}
+@keyframes rd8{0%,70%{transform:scale(1);color:var(--g);animation-timing-function:cubic-bezier(.45,0,.2,1)}72.188%{transform:scale(1.14)}74.375%{color:#0e1018}78.75%{transform:scale(1);color:#0e1018}88.75%{color:#0e1018}95.625%,100%{color:var(--g)}}
+.route.run li:nth-child(9) .dot{animation:rd8 16.0s infinite}.route.run li:nth-child(9) .dot::before{animation:rf8 16.0s infinite}
+@keyframes rln{0%{transform:scaleX(0)}4.375%{transform:scaleX(0.0169)}13.125%{transform:scaleX(0.1377)}21.875%{transform:scaleX(0.2585)}30.625%{transform:scaleX(0.3792)}39.375%{transform:scaleX(0.5000)}48.125%{transform:scaleX(0.6208)}56.875%{transform:scaleX(0.7415)}65.625%{transform:scaleX(0.8623)}74.375%{transform:scaleX(0.9831)}88.75%{transform:scaleX(0.9831)}95.625%,100%{transform:scaleX(0)}}
+.route b{display:block;font-size:15px;line-height:1.35}
+.route small{display:block;font-size:13px;color:var(--soft);margin-top:4px;line-height:1.35}
+.where{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:6px}
+.where span{font-size:12.5px;border-radius:3px;padding:1px 6px;background:var(--card);border:1px solid var(--line);direction:ltr}
+@media(max-width:900px){.route{grid-template-columns:1fr;gap:10px}.route::before{top:0;bottom:0;inset-inline:auto;inset-inline-start:22px;width:4px;height:auto}.route li{text-align:start;padding:0}.route a{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 14px;align-items:center}.route .dot{margin:0;grid-row:span 2}.where{justify-content:flex-start;margin:0}.route small{grid-column:2}}
+</style>
+<section class="band" id="flow"><div class="wrap">
+ <h2>The supply cycle I worked on</h2>
+ <p class="lead2">From purchase request to warehouse shelf: I worked on every stop here during one of my two co-ops. Select a stop to see the related case.</p>
+ <ol class="route">
+ <li><a href="#c2"><span class="dot">1</span><b>Purchase request</b><small>PR</small><span class="where"><span>GO Telecom</span><span>JAFTO</span></span></a></li>
+ <li><a href="#c2"><span class="dot">2</span><b>Quotations</b><small>RFQ and bid comparison</small><span class="where"><span>GO Telecom</span><span>JAFTO</span></span></a></li>
+ <li><a href="#c2"><span class="dot">3</span><b>Negotiation</b><small>Price, lead time, payment</small><span class="where"><span>GO Telecom</span></span></a></li>
+ <li><a href="#c2"><span class="dot">4</span><b>Purchase order</b><small>PO</small><span class="where"><span>GO Telecom</span></span></a></li>
+ <li><a href="#c1"><span class="dot">5</span><b>Shipping and tracking</b><small>ETA and contingency plan</small><span class="where"><span>GO Telecom</span></span></a></li>
+ <li><a href="#c1"><span class="dot">6</span><b>Fasah and SABER</b><small>Manifest and conformity</small><span class="where"><span>GO Telecom</span></span></a></li>
+ <li><a href="#c3"><span class="dot">7</span><b>Customs clearance</b><small>Broker and Incoterms</small><span class="where"><span>GO Telecom</span></span></a></li>
+ <li><a href="#c5"><span class="dot">8</span><b>Receiving and matching</b><small>PO, invoice, delivery note</small><span class="where"><span>GO Telecom</span><span>JAFTO</span></span></a></li>
+ <li><a href="#c4"><span class="dot">9</span><b>Storage and organization</b><small>5S and location naming</small><span class="where"><span>JAFTO</span></span></a></li>
+ </ol>
+</div></section>
+
+
+
+<style>
+#cases h2{margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 26px;max-width:62ch}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 32px}
+.tiles a{min-height:300px;padding:22px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.tiles a:hover,.tiles a:focus-visible{transform:translateY(-14px) scale(1.03);box-shadow:0 30px 60px rgba(20,20,20,.25);outline:none}
+.tiles i{font:700 40px/1 "Alexandria",sans-serif;font-style:normal;opacity:.55}
+.tiles b{margin-top:auto;font:600 20px/1.35 "Alexandria",sans-serif}
+.tiles a>span{font-size:14.5px;line-height:1.6;opacity:.88}
+
+@media(max-width:900px){.tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 2px 8px;margin-top:-8px}.tiles a{flex:0 0 64%;min-height:230px;scroll-snap-align:start}.tiles a:hover{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.tiles a{transition:none}}
+#cases .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#cases .wrap>:not(.case){grid-column:1/-1}
+.case{border:1px solid var(--line);border-radius:6px;overflow:hidden;position:relative;display:flex;flex-direction:column;scroll-margin-top:16px}
+.case.open{grid-column:1/-1}
+.case:not(.open) .in{grid-template-columns:1fr}
+.case:not(.open) .in>div:not(:last-child),.case:not(.open) .in>div:last-child>:not(h4:first-child):not(h4:first-child+p):not(.chips){display:none}
+.case .more{margin:auto 22px 18px;align-self:flex-start;min-height:44px;padding:0 18px;background:linear-gradient(var(--gf),var(--gf)) no-repeat 0 100%/100% 0%;border:1px solid var(--g);border-radius:22px;color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer;transition:background-size .5s cubic-bezier(.77,0,.18,1),color .3s}.case .more:hover,.case .more:focus-visible{background-size:100% 100%;color:#0e1018}
+@media(max-width:820px){#cases .wrap{grid-template-columns:1fr}}
+#cases .wrap{counter-reset:cs}
+.case{counter-increment:cs;background:var(--card);border-radius:10px}
+.case>header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:18px;row-gap:2px;align-items:center;padding:24px 22px 16px;border-bottom:1px solid var(--line);color:var(--ink)}
+.case>header::before{content:counter(cs,decimal-leading-zero);grid-row:1/3;grid-column:1;font:700 clamp(40px,5vw,56px)/1.2 "Alexandria",sans-serif;direction:ltr;color:transparent;-webkit-text-stroke:1.4px var(--g);background:linear-gradient(var(--gf),var(--gf)) no-repeat 0 100%/100% 0%;-webkit-background-clip:text;background-clip:text;transition:background-size .9s cubic-bezier(.77,0,.18,1)}
+.case:hover>header::before,.case.open>header::before{background-size:100% 100%}
+.case>header h3{grid-column:2/4;grid-row:1;font-size:clamp(20px,2.4vw,24px);padding-bottom:.2em}
+.case>header .tag{grid-column:2;grid-row:2;font-size:14px;color:var(--soft)}
+.case .code{grid-column:3;grid-row:2;font-size:13.5px;letter-spacing:.04em;color:var(--soft)}
+.case .in{padding:8px 22px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 40px}
+.case .full{grid-column:1/-1}
+.case h4{font-size:16.5px;margin:16px 0 4px;color:var(--c)}
+.case p{margin:0 0 6px}
+.case ul,.case ol{margin:0;padding-inline-start:20px}
+.case li{margin-bottom:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:4px;padding:3px 10px}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--soft);font-size:14px}
+tr.pick td{background:color-mix(in srgb,var(--c) 12%,transparent);font-weight:700}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14.5px}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:3px 9px}
+.flow i{font-style:normal;color:var(--soft)}
+.status{display:inline-block;font-size:14px;font-weight:700;border-radius:4px;padding:2px 10px;background:color-mix(in srgb,var(--c) 15%,transparent);color:var(--c)}
+@media(max-width:760px){.case .in{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.stack td::before{content:attr(data-l) "： ";color:var(--soft);font-weight:400}}
+</style>
+<section class="band" id="cases"><div class="wrap">
+ <h2>Real problems and how I solved them</h2>
+ <p class="lead">Five cases from my co-op training: the problem, what I did and the result.</p>
+ <div class="vy"><svg class="vy-svg vd" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="base" d="M62 0 L62 10 L62 10 C 62 20, 38 20, 38 30 L38 30 C 38 40, 62 40, 62 50 L62 50 C 62 60, 38 60, 38 70 L38 70 C 38 80, 62 80, 62 90" pathLength="1"/><path class="draw" d="M62 0 L62 10 L62 10 C 62 20, 38 20, 38 30 L38 30 C 38 40, 62 40, 62 50 L62 50 C 62 60, 38 60, 38 70 L38 70 C 38 80, 62 80, 62 90" pathLength="1"/><path class="leg l1" d="M62 0 L62 10" pathLength="1"/><path class="leg l2" d="M62 10 C 62 20, 38 20, 38 30" pathLength="1"/><path class="leg l3" d="M38 30 C 38 40, 62 40, 62 50" pathLength="1"/><path class="leg l4" d="M62 50 C 62 60, 38 60, 38 70" pathLength="1"/><path class="leg l5" d="M38 70 C 38 80, 62 80, 62 90" pathLength="1"/></svg><svg class="vy-svg vm" viewBox="0 0 24 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="base" d="M12 0 L12 90" pathLength="1"/><path class="draw" d="M12 0 L12 90" pathLength="1"/><path class="leg l1" d="M12 0 L12 10" pathLength="1"/><path class="leg l2" d="M12 10 L12 30" pathLength="1"/><path class="leg l3" d="M12 30 L12 50" pathLength="1"/><path class="leg l4" d="M12 50 L12 70" pathLength="1"/><path class="leg l5" d="M12 70 L12 90" pathLength="1"/></svg><ol><li style="--x:62%" class="r"><span class="dot"></span><a href="#c1"><em>Stop 01</em><b>A backup plan for a stuck shipment</b><span class="sm">A ship with 4 containers stuck outside Jeddah in the Hormuz crisis: an alternative route through Aqaba.</span></a></li><li style="--x:38%" class="l"><span class="dot"></span><a href="#c2"><em>Stop 02</em><b>About 40 purchase requests</b><span class="sm">Negotiated 10–15% savings on most requests, with deferred payment of up to 90 days.</span></a></li><li style="--x:62%" class="r"><span class="dot"></span><a href="#c3"><em>Stop 03</em><b>A DDP shipment with no customs broker</b><span class="sm">The supplier had no broker in the Kingdom. Solved at no cost to the company.</span></a></li><li style="--x:38%" class="l"><span class="dot"></span><a href="#c4"><em>Stop 04</em><b>A 5S project for the warehouse</b><span class="sm">Naming locations and arranging items by importance and movement.</span></a></li><li style="--x:62%" class="r"><span class="dot"></span><a href="#c5"><em>Stop 05</em><b>Two items missing on receipt</b><span class="sm">The quantity received did not match the invoice: finding the exact cause.</span></a></li></ol></div>
+
+ <article class="case" id="c1">
+  <header><h3>A backup plan for a shipment stuck in the Strait of Hormuz crisis</h3><span class="tag">GO Telecom · 2026</span></header>
+  <div class="in">
+   <div><h4>Background</h4><p>When the Strait of Hormuz closed during the 2026 crisis, shipments bound for the Kingdom were diverted to Red Sea ports, and Jeddah Islamic Port became severely congested. A ship carrying 4 containers for GO Telecom waited outside the port for one to two weeks.</p></div>
+   <div><h4>What I did</h4><ul><li>Followed up daily with the supplier and customs broker on the shipment status and the manifest</li><li>Prepared a backup plan, assigned by management, in case the ship could not berth</li><li>Completed customs clearance procedures after berthing and followed the shipment to the warehouse</li></ul></div>
+   <div class="full"><h4>Options studied</h4>
+    <div class="scroll"><table class="stack"><thead><tr><th>Option</th><th>Assessment</th></tr></thead><tbody>
+     <tr><td>Keep waiting at Jeddah</td><td>Unknown length of delay</td></tr>
+     <tr><td>Return the shipment to origin and rebook</td><td>Longest and most expensive</td></tr>
+     <tr><td>Yanbu Port</td><td>Effectively dedicated to Aramco oil exports</td></tr>
+     <tr><td>King Abdullah Port</td><td>Congestion and slow document processing</td></tr>
+     <tr><td>Jazan Port</td><td>Security risks and higher insurance cost</td></tr>
+     <tr class="pick"><td>Aqaba Port, then overland to Riyadh</td><td>Recommended option</td></tr>
+    </tbody></table></div></div>
+   <div class="full hz" id="decide"><h4>Try the decision yourself: where should the shipment berth?</h4>
+    <p class="hint">Choose an option to see how it was assessed and why it was accepted or ruled out, or select a port on the map.</p>
+ <div class="stage">
+     <div id="map"><div class="mapbox" id="mapbox" role="img" aria-label="Map of Saudi ports"></div>
+      <div class="legend"><span><i style="background:var(--g)"></i>Container and commercial</span><span><i style="background:var(--ink)"></i>Oil and industrial</span><span><i style="background:var(--bg);box-shadow:inset 0 0 0 2px var(--g)"></i>Outside the Kingdom</span><span><b></b>Proposed overland route from Aqaba</span></div>
+      <div class="info" id="info" aria-live="polite"></div></div>
+     <div>
+      <div class="opts" id="opts" role="group" aria-label="Options"></div>
+      <div class="panel" id="panel" aria-live="polite"></div></div>
+    </div>
+    <p class="fine">The ratings are qualitative (low, medium, high). They reflect the crisis as I studied it at the time and are not actual cost figures. Sources: reports on the 2026 crisis from Kuehne+Nagel, JETRO, Bloomberg and Arab News. The map is illustrative and not to exact scale.</p>
+   </div>
+   <div><h4>Recommendation</h4><p>Unload the four containers at Aqaba Port and move them overland to Riyadh, rather than returning them to the country of origin. With so few containers, trucks could be found despite the shortage at the time.</p>
+    <h4>What it required</h4><ul><li>Shipping line approval for a change of destination (COD)</li><li>Amending the bill of lading (B/L)</li><li>Transit procedures in Jordan</li><li>Customs clearance at the Saudi land border</li></ul></div>
+   <div><h4>Result</h4><p>The plan gave management an alternative ready to use if needed. After the ship berthed in Jeddah, I completed the clearance procedures with the customs broker and followed the shipment until all four containers were received at the warehouse.</p>
+    <div class="chips"><span>Contingency planning</span><span>Comparing ports and routes</span><span>Multimodal transport</span><span>Shipment tracking</span></div></div>
+  </div>
+ </article>
+
+ <article class="case" id="c2">
+  <header><h3>About 40 purchase requests: negotiating 10–15% savings</h3><span class="tag">GO Telecom · 2026</span></header>
+  <div class="in">
+   <div><h4>Background</h4><p>During my co-op in Supply Chain Management at GO Telecom in Riyadh, I worked with the procurement team on purchase requests, from receiving the request to issuing the purchase order.</p>
+    <h4>How it worked</h4><div class="flow"><span class="en">PR</span><i>→</i><span class="en">RFQ</span><i>→</i><span>Bid comparison</span><i>→</i><span>Negotiation and BAFO</span><i>→</i><span class="en">PO</span><i>→</i><span>Follow-up until delivery</span></div></div>
+   <div><h4>What I did</h4><ul><li>Processed and completed about 40 purchase requests in the company’s internal system</li><li>Purchases included laptops (Apple MacBook, Lenovo ThinkPad), network equipment including an order for 600 server shelves (1U Rack Shelf), and office supplies</li><li>Sent RFQs to several local suppliers and compared their quotations</li><li>Requested best and final offers and negotiated price, lead time and payment terms</li></ul></div>
+   <div class="full"><h4>Result</h4><ul><li>Reduced prices by 10–15% from the initial quotations on most requests</li><li>Secured deferred payment terms of up to 90 days and declined offers requiring cash in advance, which supports the company’s cash flow</li><li>Shortened quoted lead times (4–7 weeks) through negotiation and BAFO requests</li></ul>
+    <div class="chips"><span class="en">RFQ &amp; BAFO</span><span>Quotation comparison</span><span>Negotiating price, payment and lead time</span><span>Issuing purchase orders</span></div></div>
+  </div>
+ </article>
+
+ <article class="case" id="c3">
+  <header><h3>A DDP shipment with no customs broker: solved at no cost to the company</h3><span class="tag">GO Telecom · 2026</span></header>
+  <div class="in">
+   <div><h4>Background</h4><p>An imported shipment had been agreed on DDP terms, meaning the supplier covers shipping, customs clearance and duties until delivery. It then turned out that the supplier had no customs broker in the Kingdom to carry out its part, which put the shipment at risk of being held at the port.</p>
+    <h4>What I did</h4><ul><li>Contacted the supplier to resolve the problem and offered two options:<ol><li>Arrange a customs broker at its own responsibility</li><li>Use GO Telecom’s approved broker, with the supplier covering all costs</li></ol></li><li>Coordinated with the company’s broker to complete the clearance</li></ul></div>
+   <div><h4>Solution</h4><p>The supplier chose the second option. GO Telecom’s broker handled the clearance, and all costs stayed with the supplier under its original obligations. The DDP term stood with no change to the contract, and the agreement with the supplier was documented in writing by email.</p>
+    <h4>Result</h4><ul><li>Clearance completed without the shipment being held at the port</li><li>No extra cost to the company: the supplier later paid the clearance costs in full</li><li>Kept a good relationship with the supplier by offering a practical solution instead of escalating</li></ul>
+    <div class="chips"><span class="en">Incoterms (DDP)</span><span>Customs clearance</span><span>Solving problems with suppliers</span><span>Documenting agreements</span></div></div>
+  </div>
+ </article>
+
+ <article class="case" id="c4">
+  <header><h3>A 5S project to organize the warehouse</h3><span class="tag">JAFTO · 2026</span></header>
+  <div class="in">
+   <div class="full"><h4>Background</h4><p>I took part in a project to improve the organization of the main warehouse, assigned by my training supervisor. The warehouse had no unified location system, floor stock without set locations, obstructions in the aisles, and shelf labels that varied between sections. <span class="status">In progress</span></p></div>
+   <div><h4>1. Unifying location names</h4><p>Helped propose a unified naming system that links the warehouse to the system: zone, then aisle, then rack, then level. Numbering starts at the main entrance and levels run from the floor up, with a clear reason for each name.</p>
+    <h4>2. Field audit (Gemba Walk)</h4><p>Carried out a 5S audit with a department employee using the company’s approved audit form, scoring each item from 0 to 5 and recording every finding with its location (aisle and rack).</p>
+    <h4>3. Gap analysis across the five pillars</h4><ul><li><b>Sort:</b> unneeded items, scrap and the quarantine area</li><li><b>Set in order:</b> floor stock locations, labels and color coding</li><li><b>Shine:</b> cleaning schedules and equipment condition</li><li><b>Standardize:</b> work instructions, FIFO and separation of hazardous materials</li><li><b>Sustain:</b> audit follow-up and closing out actions</li></ul></div>
+   <div><h4>4. Inventory classification (VED-FSN-SDE)</h4><ul><li><b class="en">VED</b>: by how critical the item is to operations (vital, essential, desirable)</li><li><b class="en">FSN</b>: by speed of movement (fast, slow, non-moving)</li><li><b class="en">SDE</b>: by ease of supply (scarce, difficult, easy)</li></ul><p>Combining the classifications sets storage priorities: vital parts go in easy-to-reach locations with safety stock, and non-moving items are put forward for red-tag review.</p>
+    <h4>5. Corrective action plan</h4><p>Turned each gap into a specific action with a location and an owner, and gave priority to safety items (aisles, exits and hazardous materials) for immediate correction.</p>
+    <h4>6. Proposals for sustaining the results</h4><ul><li>A visual 5S board showing each zone before, during and after</li><li>Unified color coding for stock status (available, receiving, quarantine, scrap)</li><li>Regular audits to measure improvement</li></ul></div>
+   <div class="full"><div class="chips"><span class="en">5S</span><span>Field audit</span><span>Gap analysis</span><span>Storage location naming</span><span>Inventory classification</span></div></div>
+  </div>
+ </article>
+
+ <article class="case" id="c5">
+  <header><h3>Two items missing on receipt: finding the exact cause</h3><span class="tag">JAFTO · 2026</span></header>
+  <div class="in">
+   <div><h4>Problem</h4><p>While receiving an order, two items turned out not to have been delivered.</p>
+    <h4>What I did</h4><ul><li>Matched the purchase order (PO) against the tax invoice line by line until the two missing items were identified</li><li>Reviewed the correspondence with the supplier and found an earlier notice that both would be delayed</li></ul></div>
+   <div><h4>Result</h4><p>The cause of the difference was identified exactly, and the receipt was documented correctly without recording an unjustified shortage. The two delayed items were then followed up.</p>
+    <div class="chips"><span>Matching PO to invoice</span><span>Reviewing supplier correspondence</span><span>Documenting receipts</span><span>Following up delayed orders</span></div></div>
+  </div>
+ </article>
+</div></section>
+
+<style>
+.hz{margin-top:14px;padding:18px;background:var(--sea2);border-radius:6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.opts button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--gf);border-color:var(--gf);color:#0e1018}
+.opts button:focus-visible,.pin:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.panel{display:grid;grid-template-columns:1fr;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.panel h3{font-size:22px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.badge{font-size:14px;border-radius:4px;padding:2px 10px;border:1px solid transparent}.badge.rec{background:var(--gf);color:#0e1018}.badge.no{border-color:var(--soft);color:var(--soft)}.badge.alt{border-color:var(--g);color:var(--g)}
+.crit{margin-top:12px}
+.crit .row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin-bottom:4px}
+.crit .row span:first-child{font-size:15px;font-weight:500}
+.meter{height:12px;border-radius:6px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:6px;transform-origin:right center;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.crit div.row:nth-of-type(1) .meter i{animation-delay:0.00s}.crit div.row:nth-of-type(2) .meter i{animation-delay:0.15s}.crit div.row:nth-of-type(3) .meter i{animation-delay:0.30s}.crit div.row:nth-of-type(4) .meter i{animation-delay:0.45s}.crit div.row:nth-of-type(5) .meter i{animation-delay:0.60s}
+.crit .lvl{font-size:14px;color:var(--soft);white-space:nowrap}
+.crit .note{font-size:14px;color:var(--soft);margin:0 0 10px;padding-inline-start:calc(8.5em + 10px)}
+.why h4{font-size:16px;margin:0 0 4px}
+.why p{margin:0 0 12px}
+.block{border-inline-start:4px solid var(--red);padding:6px 12px;background:var(--card);font-size:15px;margin-bottom:12px}
+.fine{font-size:13.5px;color:var(--soft);margin:12px 0 0}
+@media(max-width:760px){.crit .row{grid-template-columns:7em minmax(0,1fr) 4.2em}.crit .note{padding-inline-start:0}}
+</style>
+
+
+<style>
+#decide .stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 32px;align-items:start}
+.prob{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 28px}
+.prob>div{padding:16px 18px;border-inline-start:1px solid var(--line)}.prob>div:first-child{border-inline-start:0;padding-inline-start:0}
+.prob b{display:block;font:700 15px/1.3 "Alexandria",sans-serif;color:var(--red)}.prob b.n{font-size:34px;line-height:1.1;color:var(--ink)}
+.prob p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.hint{margin:0 0 10px;font-size:14.5px;color:var(--soft)}
+#decide .info{margin-top:14px}
+.mapbox{position:relative;width:100%;border-radius:6px;overflow:hidden;background:var(--sea2);border:1px solid var(--line)}
+.mapbox svg{display:block;width:100%;height:100%;direction:ltr}
+.mapbox .draw{animation:drawr 3.6s ease-in-out infinite}
+@keyframes drawr{0%{stroke-dashoffset:1}70%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.mapbox .riy{animation:pop .5s 2.4s both}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+.info.anim>*{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.info.anim>:nth-child(1){animation-delay:0.00s}.info.anim>:nth-child(2){animation-delay:0.07s}.info.anim>:nth-child(3){animation-delay:0.14s}.info.anim>:nth-child(4){animation-delay:0.21s}.info.anim>:nth-child(5){animation-delay:0.28s}.info.anim>:nth-child(6){animation-delay:0.35s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.mapbox text{font-family:"IBM Plex Sans Arabic",sans-serif;paint-order:stroke;stroke:var(--sea2);stroke-width:4px}
+.pin{cursor:pointer}
+.info{border:1px solid var(--line);border-top:2px solid var(--c,var(--gl));background:var(--card);border-radius:8px;padding:16px 18px}
+.info h3{font-size:21px}
+.info .kind{font-size:14px;color:var(--soft);margin:2px 0 10px}
+.info h4{font-size:15px;margin:10px 0 2px;color:var(--soft)}
+.info p{margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline-end:6px;vertical-align:-1px}
+.legend b{display:inline-block;width:22px;border-top:3px dashed var(--red);margin-inline-end:6px;vertical-align:4px}
+@media(max-width:900px){#decide .stage{grid-template-columns:1fr}}@media(max-width:760px){.prob{grid-template-columns:1fr 1fr}.prob>div:nth-child(3){border-inline-start:0;padding-inline-start:0}.prob>div:nth-child(n+3){border-top:1px solid var(--line)}.prob b.n{font-size:28px}}
+</style>
+
+
+
+
+<style>
+#skills{background:var(--sea2)}
+.sk>div{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.sk>div:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,20,20,.16)}
+html.anim #skills li{opacity:0;transform:translateX(18px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+html.anim #skills.go li{opacity:1;transform:none}
+html.anim #skills.go li:nth-child(1){transition-delay:0.00s}html.anim #skills.go li:nth-child(2){transition-delay:0.09s}html.anim #skills.go li:nth-child(3){transition-delay:0.18s}html.anim #skills.go li:nth-child(4){transition-delay:0.27s}html.anim #skills.go li:nth-child(5){transition-delay:0.36s}html.anim #skills.go li:nth-child(6){transition-delay:0.45s}html.anim #skills.go li:nth-child(7){transition-delay:0.54s}html.anim #skills.go li:nth-child(8){transition-delay:0.63s}html.anim #skills.go li:nth-child(9){transition-delay:0.72s}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sk div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.sk h3{font-size:17px;margin-bottom:8px}
+.sk ul{margin:0;padding-inline-start:18px;font-size:15.5px}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+ <h2>Skills</h2>
+ <div class="sk">
+  <div><h3>Procurement</h3><ul><li>PR – RFQ – PO cycle</li><li>Bid comparison and BAFO</li><li>Negotiating prices and payment terms</li><li>Supplier evaluation</li></ul></div>
+  <div><h3>Shipping and clearance</h3><ul><li>Incoterms, B/L and L/C</li><li>Fasah and SABER platforms</li><li>HS Code and customs declaration</li><li><span class="en">Demurrage &amp; Detention</span></li><li>Maritime shipping documents</li></ul></div>
+  <div><h3>Warehousing</h3><ul><li>5S methodology</li><li>Storage location systems</li><li>VED-FSN-SDE classification</li><li>Receiving and matching</li></ul></div>
+  <div><h3>General</h3><ul><li>Contingency planning</li><li>Documenting agreements and records</li><li>Coordination between departments</li><li>Communication and teamwork</li><li>Accuracy and attention to detail</li><li>Word and PowerPoint</li><li>Arabic (native) and English</li></ul></div>
+ </div>
+</div></section>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('anim');const sk=document.getElementById('skills');new IntersectionObserver((es,ob)=>{if(es.some(e=>e.isIntersecting)){sk.classList.add('go');ob.disconnect()}},{threshold:.25}).observe(sk)}
+</script>
+
+<style>
+#study{border-top:1px solid var(--line)}
+#study h2{margin-bottom:6px}
+#study h3.grp{font-size:20px;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+#study h3.grp i{width:14px;height:14px;border-radius:50%;background:var(--g)}#study h3.grp.alt i{background:none;border:2px solid var(--g)}.courses.b .course::before{color:var(--soft)}
+#study{counter-reset:crs}
+.courses{border-top:1px solid var(--line);margin-bottom:12px}
+.course{counter-increment:crs;display:grid;grid-template-columns:64px minmax(0,1.1fr) minmax(0,1.5fr) 44px;column-gap:24px;align-items:center;padding:18px 10px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .3s}
+.course::before{content:counter(crs,decimal-leading-zero);grid-row:1;grid-column:1;font:700 15px/1 "Alexandria",sans-serif;color:var(--c)}
+.course:hover,.course.open{background:var(--card)}
+.course dl{display:contents}
+.course h4{grid-row:1;grid-column:2;margin:0;font-size:19px;transition:color .3s}
+.course:hover h4,.course.open h4{color:var(--c)}
+.course dt{display:none;font-weight:700;color:var(--c);font-size:13.5px;margin-top:16px;align-self:end}
+.course dd{margin:0;font-size:15.5px;line-height:1.75;align-self:start}
+.course dd:not(:last-of-type){display:none}
+.course dd:last-of-type{grid-row:1;grid-column:3;align-self:center}
+.course .more{grid-row:1;grid-column:4;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;line-height:1;cursor:pointer;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s,color .3s}
+.course.open .more{transform:rotate(45deg);background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.course.open dt:not(:last-of-type),.course.open dd:not(:last-of-type){display:block}
+.course.open dt:nth-of-type(1){grid-row:2;grid-column:2}.course.open dd:nth-of-type(1){grid-row:3;grid-column:2}
+.course.open dt:nth-of-type(2){grid-row:2;grid-column:3}.course.open dd:nth-of-type(2){grid-row:3;grid-column:3}
+.course.open dt,.course.open dd{animation:crsin .45s cubic-bezier(.2,.8,.2,1) both}
+.course.open dd{padding-bottom:6px}
+@keyframes crsin{from{opacity:0;transform:translateY(10px)}}
+.course dd a{font-size:14px;color:var(--blue);font-weight:500}
+.course .chips span{font-size:13.5px}
+.course .chips{margin-top:0;gap:6px}.course .chips span span{border:0;background:none;padding:0;font-size:inherit}
+@media(max-width:760px){.course{grid-template-columns:34px minmax(0,1fr) 40px;column-gap:12px;padding:16px 4px}
+.course .more{grid-row:1/3;grid-column:3}
+.course dd:last-of-type{grid-row:2;grid-column:2;margin-top:8px}
+.course .chips span{font-size:12.5px;padding:2px 8px}
+.course.open dt:nth-of-type(1){grid-row:3;grid-column:2/4}.course.open dd:nth-of-type(1){grid-row:4;grid-column:2/4}
+.course.open dt:nth-of-type(2){grid-row:5;grid-column:2/4}.course.open dd:nth-of-type(2){grid-row:6;grid-column:2/4}}
+@media(prefers-reduced-motion:reduce){.course.open dt,.course.open dd{animation:none}.course .more{transition:none}}
+</style>
+<section class="band" id="study"><div class="wrap">
+ <h2>From study to work</h2>
+ <p class="lead2">Courses from my major: some I applied during my co-ops, and others build skills the sector asks for.</p>
+
+ <h3 class="grp"><i></i>Courses I applied in training</h3>
+ <div class="courses">
+  <article class="course"><h4>Multimodal transport</h4><dl>
+   <dt>What I learned</dt><dd>Incoterms and the responsibilities of buyer and seller, the liability of the multimodal transport operator, and combining sea and land transport.</dd>
+   <dt>Where I applied it</dt><dd>Solved a DDP shipment problem at no cost to the company, and proposed the Aqaba (sea) then Riyadh (land) route during the Hormuz crisis. <a href="#c3">DDP shipment</a> · <a href="#c1">Hormuz crisis</a></dd>
+   <dt>Skills</dt><dd><div class="chips"><span class="en">Incoterms</span><span>Supplier contract management</span><span>Route planning</span></div></dd></dl></article>
+  <article class="course"><h4>Carriage of Goods Law</h4><dl>
+   <dt>What I learned</dt><dd>The functions of the bill of lading, carrier liability, when risk and ownership pass, and the role of intermediaries such as customs brokers and freight forwarders.</dd>
+   <dt>Where I applied it</dt><dd>Followed shipments with the customs broker, and identified what the contingency plan required: a change of destination and an amended bill of lading. <a href="#c1">Hormuz crisis</a></dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Shipping documents (B/L)</span><span>Customs clearance</span><span>Responsibilities of each party</span></div></dd></dl></article>
+  <article class="course"><h4>Port Operations</h4><dl>
+   <dt>What I learned</dt><dd>Port operating areas, vessel time in port, berthing procedures, shipment tracking and electronic data interchange.</dd>
+   <dt>Where I applied it</dt><dd>Tracked shipment status and arrival times on the Fasah platform while Jeddah port was congested.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Cargo tracking</span><span class="en">EDI</span><span>Port Operations</span></div></dd></dl></article>
+  <article class="course"><h4>Logistics</h4><dl>
+   <dt>What I learned</dt><dd>The five warehouse operations, managing locations and zones, physical distribution, just-in-time supply and third-party logistics.</dd>
+   <dt>Where I applied it</dt><dd>Receiving, recording and issuing at JAFTO, and helping unify warehouse location names in the 5S project. <a href="#c4">5S project</a></dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Warehouse management</span><span>Location systems</span><span class="en">3PL</span></div></dd></dl></article>
+  <article class="course"><h4>Managerial and Cost Accounting</h4><dl>
+   <dt>What I learned</dt><dd>Differential analysis for decisions, fixed and variable costs, the break-even point, and budgets including the cash budget.</dd>
+   <dt>Where I applied it</dt><dd>Compared quotations and negotiated deferred payment of up to 90 days to support cash flow. <a href="#c2">Negotiation case</a></dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Cost analysis</span><span>Cash flow</span><span>Purchasing decisions</span></div></dd></dl></article>
+ </div>
+
+ <h3 class="grp alt"><i></i>Courses that build skills the sector asks for</h3>
+ <div class="courses b">
+  <article class="course"><h4>Container Terminal Management</h4><dl>
+   <dt>What I learned</dt><dd>Container terminal operations from berth to gate, equipment systems, and calculating berth and yard capacity.</dd>
+   <dt>Value at work</dt><dd>Understanding why terminals become congested, and coordinating with operators to collect containers on time.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Terminal operations</span><span>Capacity</span></div></dd></dl></article>
+  <article class="course"><h4>Cargo Operations</h4><dl>
+   <dt>What I learned</dt><dd>Ship types, handling equipment, safety, dangerous goods under IMDG, refrigerated cargo and cargo segregation.</dd>
+   <dt>Value at work</dt><dd>Handling special and dangerous cargo safely in shipping, receiving and storage.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Dangerous goods (IMDG)</span><span>Handling safety</span></div></dd></dl></article>
+  <article class="course"><h4>International Economics</h4><dl>
+   <dt>What I learned</dt><dd>International trade theories, exchange rates, the balance of payments, economic integration and the World Trade Organization.</dd>
+   <dt>Value at work</dt><dd>Understanding how customs duties and exchange rates affect import cost, and how regional agreements such as the GCC affect the movement of goods.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span>International trade</span><span>Customs policy</span></div></dd></dl></article>
+  <article class="course"><h4>Shipping Accounting</h4><dl>
+   <dt>What I learned</dt><dd>Calculating voyage cost (fuel, crew and port dues) and depreciation.</dd>
+   <dt>Value at work</dt><dd>Estimating shipping cost and comparing shipping line offers on the numbers.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Shipping cost</span><span>Financial analysis</span></div></dd></dl></article>
+  <article class="course"><h4>Ship Chartering</h4><dl>
+   <dt>What I learned</dt><dd>Charter parties, laytime, demurrage, notice of readiness and the economics of voyage costs.</dd>
+   <dt>Value at work</dt><dd>Estimating how vessel waiting time and demurrage affect shipping cost and the receipt date.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span class="en">Demurrage &amp; Detention</span><span>Charter parties</span><span>Voyage cost</span></div></dd></dl></article>
+  <article class="course"><h4>Marine Insurance</h4><dl>
+   <dt>What I learned</dt><dd>Principles of marine insurance, policy types, cargo and hull insurance, and total and partial loss.</dd>
+   <dt>Value at work</dt><dd>Including insurance cost and risk when comparing alternative ports and routes.</dd>
+   <dt>Skills</dt><dd><div class="chips"><span>Cargo insurance</span><span>Risk management</span></div></dd></dl></article>
+ </div>
+</div></section>
+
+
+
+<style>
+#ksa h2{margin-bottom:6px}
+.ksa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ksa{counter-reset:k}.ksa article{counter-increment:k;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 18px 16px;overflow:hidden}.ksa h3::before{content:counter(k,decimal-leading-zero);display:block;font:700 13px/1.6 "Alexandria",sans-serif;color:var(--g);direction:ltr;text-align:start}
+.ksa h3{font-size:18px;margin-bottom:2px}
+.ksa .what{font-size:14px;color:var(--soft);margin:0 0 8px}
+.ksa p{margin:0;font-size:15.5px}
+@media(max-width:900px){.ksa{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ksa{grid-template-columns:1fr}}
+</style>
+<section class="band" id="ksa"><div class="wrap">
+ <h2>Knowledge of the Saudi market</h2>
+ <p class="lead2">The local systems and bodies I dealt with during training, and what I learned from them.</p>
+ <div class="ksa">
+  <article><h3>Fasah platform</h3><p class="what">Trade and clearance platform</p><p>I used it to track shipment status and arrival times, and to check that the manifest was uploaded and the customs declaration complete before clearance.</p></article>
+  <article><h3>SABER platform</h3><p class="what">Product conformity</p><p>I dealt with its requirements for imported products: the HS Code, commercial invoice, bill of lading and broker details.</p></article>
+  <article><h3>Saudi ports</h3><p class="what">Red Sea and Arabian Gulf</p><p>I followed how the Strait of Hormuz crisis affected Saudi ports: shipments diverted to the Red Sea, congestion at Jeddah, and the need for land and sea alternatives.</p></article>
+  <article><h3>Vision 2030</h3><p class="what">The Kingdom as a logistics hub</p><p>The Vision aims to make the Kingdom a global logistics hub linking three continents, which raises demand for local supply chain talent.</p></article>
+ </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px}
+h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:18px}
+.about p{margin:0 0 12px;max-width:62ch}
+.edu{border-inline-start:2px solid var(--gl);padding:4px 18px}
+.edu h3{font-size:19px}
+.edu ul{margin:8px 0 0;padding-inline-start:20px}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap two about">
+ <div>
+  <h2>About</h2>
+  <p>A student at the Faculty of Maritime Studies, King Abdulaziz University, majoring in Supply Chain Management and Maritime Business. Across two co-ops I worked on the full supply cycle: from purchase requests and supplier negotiation, to shipment tracking and customs clearance, then receiving and warehouse organization.</p>
+ </div>
+ <div><h2>Education</h2><div class="edu">
+  <h3>King Abdulaziz University, Faculty of Maritime Studies</h3>
+  <p style="margin:4px 0 0;color:var(--soft)">Bachelor’s in Supply Chain Management and Maritime Business · 2023 – 2027 (expected)</p>
+  <ul>
+   <li>GPA 4.28 out of 5</li>
+   <li>Certificate of Academic Excellence 2024 – 2025</li>
+   <li>First-class honors in secondary school</li>
+  </ul>
+ </div></div>
+</div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:18px}
+.cert{display:block;margin:0;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);transition:transform .35s,border-color .35s}
+.cert img{display:block;width:100%;height:auto;aspect-ratio:1320/918;object-fit:cover;background:#fff}
+.cert figcaption{padding:14px 16px 16px}
+.cert b{display:block;font:600 18px/1.4 "Alexandria",sans-serif}
+.cert small{display:block;margin-top:4px;font-size:14px;color:var(--soft);line-height:1.6}
+.cert:hover,.cert:focus-visible{transform:translateY(-4px);border-color:var(--g);outline:none}
+@media(prefers-reduced-motion:reduce){.cert{transition:none}.cert:hover{transform:none}}
+</style>
+<section class="band" id="certs"><div class="wrap">
+ <h2>Certificates</h2>
+ <div class="certs">
+  <a class="cert" href="certs/go-telecom.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="certs/go-telecom.jpg" alt="Certificate of Appreciation from GO Telecom for completing the Cooperative Training Program" loading="lazy" width="1320" height="917"><figcaption><b>Certificate of Appreciation · GO Telecom</b><small>Completed the Cooperative Training Program in Supply Chain Management, 14 June to 1 September 2026</small></figcaption></figure></a>
+  <a class="cert" href="certs/kau-excellence.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="certs/kau-excellence.jpg" alt="Certificate of Excellence from King Abdulaziz University" loading="lazy" width="1320" height="918"><figcaption><b>Certificate of Excellence · King Abdulaziz University</b><small>“Excellent” GPA in the 2024–2025 academic year, from the Deanship of Student Affairs</small></figcaption></figure></a>
+ </div>
+</div></section>
+
+<style>
+#contact{background:var(--sea);color:#fff}
+#contact h2{color:#fff}
+.ct{border-top:1px solid rgba(255,255,255,.25)}
+.ct a{display:grid;grid-template-columns:11em minmax(0,1fr) auto;align-items:center;gap:12px;padding:24px 16px;border-bottom:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s}
+.ct a:hover,.ct a:focus-visible{transform:translateX(-12px);background:rgba(255,255,255,.07);outline:none}
+.ct small{font-size:15px;color:rgba(255,255,255,.7)}
+.ct b{font:600 clamp(18px,2.4vw,28px)/1.3 "Alexandria",sans-serif;overflow-wrap:anywhere}
+.ct b.en{font-family:inherit;justify-self:start}
+.ct i{font-style:normal;font-size:22px}
+@media(max-width:640px){.ct a{grid-template-columns:minmax(0,1fr) auto;padding:18px 6px}.ct small{grid-column:1/-1}.ct i{grid-row:2;grid-column:2}.ct a:hover{transform:translateX(-6px)}}
+@media(prefers-reduced-motion:reduce){.ct a{transition:none}}
+footer{padding:18px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section class="band" id="contact"><div class="wrap">
+ <h2>Get in touch</h2>
+ <p style="margin:0 0 20px;max-width:60ch">Open to training and job opportunities in supply chain and logistics.</p>
+ <div class="ct">
+  <a href="mailto:khaled.alrayqi1@gmail.com"><small>Email</small><b class="en">khaled.alrayqi1@gmail.com</b><i>→</i></a>
+  <a href="https://wa.me/966531490600"><small>Phone and WhatsApp</small><b class="en" dir="ltr">+966 53 149 0600</b><i>→</i></a>
+  <a href="cv/Khaled_AlRayqi_CV.pdf" download><small>CV</small><b>Download PDF</b><i>↓</i></a>
+  <a href="https://www.linkedin.com/in/khaled-alrayqi"><small>LinkedIn</small><b class="en">in/khaled-alrayqi</b><i>→</i></a>
+ </div>
+</div></section>
+<footer>Khaled Al-Rayqi · 2026<span id="vc" hidden></span></footer>
+<script>
+
+(function(){var K='/rq7a587d/e98967cceb',U='https://abacus.jasoncameron.dev',o={referrerPolicy:'no-referrer'};
+if(location.hostname!=='rqi6.github.io')return;
+if(/[?&]me\b/.test(location.search))localStorage.setItem('me','1');
+if(localStorage.getItem('me')){fetch(U+'/get'+K,o).then(function(r){return r.ok?r.json():{value:0}}).then(function(d){var e=document.getElementById('vc');e.textContent=' · '+'Visits: '+d.value;e.hidden=false}).catch(function(){});return}
+if(!sessionStorage.getItem('v')&&!navigator.webdriver){sessionStorage.setItem('v','1');fetch(U+'/hit'+K,o).catch(function(){})}})();
+</script>
+
+<script>
+{
+const L=['Low','Medium','High'];
+const C=['Time to receipt','Risk','Procedural complexity','Relative cost'];
+const O=[
+{n:'Wait at Jeddah',v:'Fallback',vc:'--ochre',s:[3,1,1,2],t:['Unknown waiting time; ships waited one to two weeks','No change of route','Usual procedures, no amendments','Late receipt and delays to related work'],w:'Workable while the wait is short, but it gives no date to plan around.'},
+{n:'Return to origin',v:'Ruled out',vc:'--red',s:[3,2,3,3],t:['A return voyage, then a new booking and another wait','Congestion may recur on the way back','New booking and new shipping documents','Double shipping for the four containers'],w:'The longest and most expensive option, with no guarantee of a faster arrival.'},
+{n:'Yanbu Port',v:'Ruled out',vc:'--red',b:'Port capacity was taken up by Aramco oil exports after Hormuz closed.',s:[2,2,2,2],t:['The nearest port north of Jeddah','Operating pressure on the port','Change of destination within the Kingdom','Overland transport to Riyadh'],w:'Suitable in theory, but not available in practice for commercial containers at the time.'},
+{n:'King Abdullah Port',v:'Ruled out',vc:'--red',b:'Congestion similar to Jeddah, with slow document processing.',s:[3,1,2,2],t:['Congestion and document delays that could exceed two weeks','Within the Kingdom','Change of destination within the Kingdom','Overland transport to Riyadh'],w:'It moves the problem from one congested port to another.'},
+{n:'Jazan Port',v:'Ruled out',vc:'--red',b:'Its closeness to the Yemeni border raises security risk and insurance cost.',s:[2,3,2,3],t:['Less congested','Security risks in the area','Change of destination within the Kingdom','Higher insurance and a longer overland distance'],w:'Security risk and insurance cost outweigh the advantage of less congestion.'},
+{n:'Aqaba, then overland to Riyadh',v:'Recommended',vc:'--green',s:[2,2,3,2],t:['Faster berthing, then a long overland leg','Crossing an international border','Change of destination, amended bill of lading, transit and land clearance','Only 4 trucks, a number that could be found'],w:'It turns an open-ended wait into a plan with a clear date. There are more procedures, but they are known and can be prepared in advance.'}];
+const opts=document.getElementById('opts'),panel=document.getElementById('panel');
+const color=['var(--g)','var(--g)','var(--g)'];
+const show=i=>{
+ const o=O[i];
+ opts.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ if(typeof showP==='function')showP(O2P[i],true);
+ panel.innerHTML=`<div><h3>${o.n}<span class="badge ${o.vc==='--green'?'rec':o.vc==='--red'?'no':'alt'}">${o.v}</span></h3><div class="crit">${C.map((c,k)=>`<div class="row"><span>${c}</span><span class="meter"><i style="width:${o.s[k]*33.3}%;background:${color[o.s[k]-1]}"></i></span><span class="lvl">${L[o.s[k]-1]}</span></div><p class="note">${o.t[k]}</p>`).join('')}</div></div><div class="why">${o.b?`<div class="block">${o.b}</div>`:''}<h4>Verdict</h4><p>${o.w}</p><h4>What actually happened</h4><p>The ship berthed in Jeddah before the plan was needed, and I followed the clearance until the containers reached the warehouse.</p></div>`;
+};
+opts.innerHTML=O.map((o,i)=>`<button type="button" aria-pressed="false">${o.n}</button>`).join('');
+opts.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+const O2P=[0,0,2,1,4,8];
+
+const box=document.getElementById('mapbox'),info=document.getElementById('info');
+const land=[[34.95,29.35],[35.7,27.35],[36.45,26.25],[37.25,25.05],[38.05,24.08],[39,22.8],[39.17,21.48],[40.27,20.15],[41.08,19.13],[42.55,16.89],[42.8,16.4],[43.9,17.4],[46.5,17.3],[48.2,18.2],[52,19],[55.6,20],[55.6,22.7],[52.6,22.95],[51.6,24.25],[51.25,24.6],[50.8,24.75],[50.55,25.2],[50.15,26.1],[50.2,26.5],[49.6,27.1],[48.85,27.6],[48.45,28.45],[47.7,28.5],[46.55,29.1],[44.7,29.2],[42.1,31.1],[40,32],[39.2,32.15],[37,31.5],[38,30.5],[37.5,30],[36.5,29.5]];
+const P=[
+{n:'Jeddah Islamic Port',k:'Container and commercial · Red Sea',x:39.17,y:21.47,c:'--blue',a:'end',dy:4,r:'The Kingdom’s main commercial gateway and the largest container port on the Red Sea.',z:'It received most shipments diverted from the Gulf, became congested, and ships waited one to two weeks. This is where the GO Telecom shipment waited.'},
+{n:'King Abdullah Port',k:'Container and transshipment · Red Sea',x:39.1,y:22.5,c:'--blue',a:'end',dy:0,r:'A modern port north of Jeddah that works largely in transshipment.',z:'It became an alternative to Jeddah but was congested in turn, and document processing there was sometimes delayed by more than two weeks.'},
+{n:'Yanbu',k:'Oil and industrial · Red Sea',x:38.05,y:24.08,c:'--ochre',a:'end',dy:0,r:'The largest crude oil and petrochemical loading facility on the Red Sea, which also includes a commercial port.',z:'It became the only remaining outlet for Saudi oil exports, so its capacity was taken up by Aramco exports.'},
+{n:'Duba Port (NEOM)',k:'Commercial · Red Sea',x:35.7,y:27.35,c:'--blue',a:'start',dy:0,r:'A port in the northwest of the Kingdom, within the NEOM area.',z:'A limited option for containers, as it has no container terminal of Jeddah’s size.'},
+{n:'Jazan',k:'Commercial and industrial · Red Sea',x:42.55,y:16.89,c:'--blue',a:'end',dy:0,r:'A southern port near the Yemeni border that the government encourages as a backup port.',z:'It was not widely used because of security concerns and higher insurance cost.'},
+{n:'Dammam',k:'Container and commercial · Arabian Gulf',x:50.2,y:26.45,c:'--blue',a:'start',dy:24,r:'King Abdulaziz Port, the main container gateway on the Arabian Gulf.',z:'Major shipping lines restricted calls here after Hormuz closed, so cargo moved west to Jeddah.'},
+{n:'Ras Tanura',k:'Oil · Arabian Gulf',x:50.16,y:26.66,c:'--ochre',a:'start',dy:2,r:'One of the largest crude oil export terminals in the world.',z:'Its exports through Hormuz stopped, and oil was redirected to Yanbu through the East–West pipeline.'},
+{n:'Jubail',k:'Industrial and commercial · Arabian Gulf',x:49.65,y:27.0,c:'--ochre',a:'end',dy:-14,r:'Jubail Commercial Port and King Fahd Industrial Port, serving the industrial city.',z:'It was affected by the Hormuz closure, and a new rail corridor linked it to Jordan through the Al Haditha crossing.'},
+{n:'Aqaba (Jordan)',k:'Outside the Kingdom · Gulf of Aqaba',x:35.0,y:29.5,c:'--green',a:'start',dy:-14,r:'Jordan’s only seaport, and an important route for goods bound for Iraq and Saudi Arabia.',z:'It announced it was ready for about 30% more volume. This is the port I proposed for unloading the shipment and moving it overland to Riyadh.'}];
+let sel=0;
+const showP=(i,f)=>{if(!f){const j=O2P.indexOf(i);if(j>-1){show(j);return}opts.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',false))}sel=i;const o=P[i];info.style.setProperty('--c',`var(${o.c})`);info.classList.remove('anim');void info.offsetWidth;info.classList.add('anim');info.innerHTML=`<h3>${o.n}</h3><p class="kind">${o.k}</p><h4>Role</h4><p>${o.r}</p><h4>During the 2026 crisis</h4><p>${o.z}</p>`;draw()};
+const draw=()=>{
+ const W=box.clientWidth,x0=33.2,x1=59.2,y0=31.2,y1=15.6,cs=.91,k=W/((x1-x0)*cs),H=Math.round((y0-y1)*k);
+ box.style.height=H+'px';
+ const X=l=>((l-x0)*cs*k).toFixed(1),Y=t=>((y0-t)*k).toFixed(1);
+ const fs=W<340?9:W<520?12:14;
+ let g=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><polygon points="${land.map(q=>X(q[0])+','+Y(q[1])).join(' ')}" fill="var(--bg)" stroke="var(--soft)" stroke-opacity=".5" stroke-width="1.5"/>`;
+ const rp=[[35,29.5],[36.57,28.38],[41.7,27.5],[46.7,24.7]].map(q=>X(q[0])+','+Y(q[1])).join(' '),go=box.dataset.seen==='1'&&!box.dataset.done;
+  g+=`<mask id="rmask"><polyline points="${rp}" fill="none" stroke="#fff" stroke-width="10" pathLength="1" ${box.dataset.still?'':box.dataset.seen?'class="draw" stroke-dasharray="1" stroke-dashoffset="1"':'stroke-dasharray="1" stroke-dashoffset="1"'}/></mask><polyline points="${rp}" fill="none" stroke="var(--red)" stroke-width="3" stroke-dasharray="7 6" mask="url(#rmask)"/>`;
+  if(go)box.dataset.done='1';
+ g+=`<g class="${go?'riy':''}" style="transform-box:fill-box;transform-origin:center"><circle cx="${X(46.7)}" cy="${Y(24.7)}" r="6" fill="var(--ink)"/><text x="${X(46.7)}" y="${+Y(24.7)+20}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="var(--ink)">Riyadh</text></g>`;
+ const hx=X(56.4),hy=Y(26.6);
+ g+=`<path d="M${hx-7} ${hy-7}L${+hx+7} ${+hy+7}M${+hx+7} ${hy-7}L${hx-7} ${+hy+7}" stroke="var(--red)" stroke-width="4"/><text x="${hx}" y="${hy-12}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="var(--red)">Hormuz</text>`;
+ g+=`<text x="${X(36.6)}" y="${Y(19)}" font-size="${fs}" fill="var(--soft)" text-anchor="middle">Red Sea</text><text x="${X(52.4)}" y="${Y(28.7)}" font-size="${fs}" fill="var(--soft)" text-anchor="middle">Arabian Gulf</text>`;
+ P.forEach((o,i)=>{const px=X(o.x),py=Y(o.y),on=i===sel,dx=o.a==='end'?-12:12;
+  g+=`<g class="pin" data-i="${i}" tabindex="0" role="button" aria-label="${o.n}"><circle cx="${px}" cy="${py}" r="16" fill="transparent"/><circle cx="${px}" cy="${py}" r="${on?9:6.5}" fill="${o.c==='--green'?'var(--bg)':'var('+o.c+')'}" stroke="${o.c==='--green'?'var(--g)':'var(--bg)'}" stroke-width="2.5"/>${on?`<circle cx="${px}" cy="${py}" r="14" fill="none" stroke="var(${o.c})" stroke-width="2"/>`:''}<text x="${+px+dx}" y="${+py+4+o.dy}" text-anchor="${o.a}" font-size="${fs}" font-weight="${on?700:500}" fill="var(--ink)">${o.n.replace(' (Jordan)','').replace(' Islamic Port','').replace('King Abdullah Port','K.Abdullah').replace(' Port','')}</text></g>`;});
+ box.innerHTML=g+'</svg>';
+ box.querySelectorAll('.pin').forEach(p=>{const i=+p.dataset.i;p.addEventListener('click',()=>showP(i));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showP(i)}})});
+};
+const mro=new ResizeObserver(draw);mro.observe(box);
+new IntersectionObserver((es,ob)=>{if(es.some(e=>e.isIntersecting)){box.dataset.seen='1';if(matchMedia('(prefers-reduced-motion: reduce)').matches)box.dataset.still='1';draw();ob.disconnect()}},{threshold:.4}).observe(box);
+show(5);
+}
+</script>
+<script>
+document.querySelectorAll('.course').forEach(c=>{const b=document.createElement('button');b.type='button';b.className='more';b.textContent='+';b.setAttribute('aria-label','Details');b.setAttribute('aria-expanded','false');c.append(b);c.addEventListener('click',e=>{if(e.target.closest('a'))return;const o=c.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+</script>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+ const st=document.createElement('style');st.textContent='.rv{opacity:0;transform:translateY(48px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}';document.head.append(st);
+ const items=[];document.querySelectorAll('section.band > .wrap').forEach(w=>[...w.children].forEach(c=>items.push(c)));
+ document.querySelectorAll('.courses > *, .jobs > *, .cases > *').forEach(c=>items.push(c));
+ const io=new IntersectionObserver(es=>{let k=0;es.forEach(e=>{if(e.isIntersecting){e.target.style.transitionDelay=(k++*0.08)+'s';e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+ [...new Set(items)].forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('rv');io.observe(el)}});
+}
+</script>
+<script>
+{const open=(c,b,o)=>{c.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Hide details −':'Read the full case +'};
+document.querySelectorAll('.case').forEach(c=>{const b=document.createElement('button');b.type='button';b.className='more';c.append(b);open(c,b,false);b.addEventListener('click',()=>open(c,b,!c.classList.contains('open')))});
+const byHash=()=>{const t=document.getElementById(location.hash.slice(1)),c=t&&t.closest('.case');if(c){open(c,c.querySelector('.more'),true);if(t!==c)requestAnimationFrame(()=>t.scrollIntoView())}};
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const t=document.getElementById(a.getAttribute('href').slice(1)),c=t&&t.closest('.case');if(c&&!c.classList.contains('open')){open(c,c.querySelector('.more'),true);requestAnimationFrame(()=>t.scrollIntoView())}}));
+addEventListener('hashchange',byHash);byHash();}
+</script>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="gpanel" aria-label="Menu"><span></span><span></span><span></span></button>
+<div class="gscrim" id="gscrim"></div>
+<nav class="gpanel" id="gpanel" aria-label="Page sections" tabindex="-1">
+ <div class="glabel">Sections</div>
+ <ul>
+  <li style="--i:0"><a href="#experience"><small>01</small>Experience</a></li>
+  <li style="--i:1"><a href="#flow"><small>02</small>Supply cycle</a></li>
+  <li style="--i:2"><a href="#cases"><small>03</small>Cases</a></li>
+  <li style="--i:3"><a href="#skills"><small>04</small>Skills</a></li>
+  <li style="--i:4"><a href="#study"><small>05</small>Study</a></li>
+  <li style="--i:5"><a href="#ksa"><small>06</small>Saudi market</a></li>
+  <li style="--i:6"><a href="#about"><small>07</small>About and education</a></li>
+  <li style="--i:7"><a href="#certs"><small>08</small>Certificates</a></li>
+  <li style="--i:8"><a href="#contact"><small>09</small>Contact</a></li>
+ </ul>
+ <div class="gfoot">
+  <span class="gavail"><b></b>Available for work in 2027</span>
+  <a href="mailto:khaled.alrayqi1@gmail.com">khaled.alrayqi1@gmail.com</a>
+  <a href="https://www.linkedin.com/in/khaled-alrayqi">LinkedIn</a>
+  <a href="index.html" hreflang="ar" lang="ar">العربية</a>
+ </div>
+</nav>
+<style>
+:root{--glass:light-dark(rgba(244,242,238,.55),rgba(14,16,24,.62));--mease:cubic-bezier(.77,0,.18,1)}
+body.mlock{overflow:hidden}
+.burger{position:fixed;top:16px;right:clamp(14px,3vw,36px);z-index:50;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 20px rgba(20,20,20,.08)}
+.burger:focus-visible,.gpanel a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.burger span{grid-area:1/1;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .55s var(--mease),opacity .3s}
+.burger span:nth-child(1){transform:translateY(-7px)}.burger span:nth-child(3){transform:translateY(7px)}
+.burger[aria-expanded=true] span:nth-child(1){transform:rotate(45deg)}.burger[aria-expanded=true] span:nth-child(2){opacity:0;transform:scaleX(0)}.burger[aria-expanded=true] span:nth-child(3){transform:rotate(-45deg)}
+.gscrim{position:fixed;inset:0;z-index:30;background:rgba(20,20,20,.28);opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+.gpanel{position:fixed;top:0;right:0;bottom:0;z-index:40;width:min(50vw,640px);min-width:min(92vw,340px);padding:96px clamp(24px,4vw,56px) 36px;display:flex;flex-direction:column;overflow-y:auto;background:var(--glass);-webkit-backdrop-filter:blur(26px) saturate(1.5);backdrop-filter:blur(26px) saturate(1.5);border:1px solid rgba(255,255,255,.3);border-right:0;border-radius:44px 0 0 44px;box-shadow:-30px 0 80px rgba(20,20,20,.18);transform:translateX(104%);visibility:hidden;transition:transform .7s var(--mease),visibility 0s .7s}
+body.mopen .gscrim{opacity:1;visibility:visible;transition:opacity .5s}
+body.mopen .gpanel{transform:none;visibility:visible;transition:transform .7s var(--mease)}
+.glabel{font-size:13px;color:var(--soft);margin-bottom:18px}
+.gpanel ul{list-style:none;padding:0;margin:0}
+.gpanel li{border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent);opacity:0;transform:translateX(30px);transition:opacity .4s,transform .5s var(--mease)}
+body.mopen .gpanel li{opacity:1;transform:none;transition-delay:calc(.18s + var(--i)*.06s)}
+.gpanel li a{display:flex;align-items:baseline;gap:16px;padding:14px 0;color:var(--ink);text-decoration:none;font:700 clamp(28px,4.4vw,52px)/1.2 "Alexandria",sans-serif;transition:padding .35s,color .3s}
+.gpanel li a small{font:500 13px "IBM Plex Sans Arabic",sans-serif;color:var(--blue);min-width:24px}
+.gpanel li a:hover,.gpanel li a.on{padding-inline-start:14px;color:var(--blue)}
+.gfoot{margin-top:auto;padding-top:26px;display:grid;gap:10px;font-size:15px}
+.gfoot a{color:var(--ink);text-decoration:none;font-weight:500;border-bottom:1px solid var(--line);width:max-content;direction:ltr}
+.gavail{display:flex;gap:9px;align-items:center;font-weight:500}
+.gavail b{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(227,197,71,.25);animation:gp 2s infinite}
+@keyframes gp{50%{box-shadow:0 0 0 8px rgba(227,197,71,0)}}
+@media(max-width:700px){.gpanel{width:88vw;border-radius:32px 0 0 32px}}
+.gpanel li a{font-size:clamp(24px,min(4.4vw,5.4vh),52px);padding:10px 0}
+@media(prefers-reduced-motion:reduce){.burger span,.gscrim,.gpanel,.gpanel li,.gpanel li a{transition:none!important}}
+</style>
+<script>
+{const b=document.getElementById('burger'),p=document.getElementById('gpanel'),bd=document.body;
+const set=o=>{bd.classList.toggle('mopen',o);bd.classList.toggle('mlock',o);b.setAttribute('aria-expanded',o);if(o)setTimeout(()=>p.querySelector('a').focus(),60);else b.focus()};
+const isOpen=()=>b.getAttribute('aria-expanded')==='true';
+b.onclick=()=>set(!isOpen());document.getElementById('gscrim').onclick=()=>set(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen())set(false)});
+p.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();set(false);const t=document.querySelector(a.getAttribute('href'));setTimeout(()=>t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}),30)}));}
+</script>
+<canvas id="bgnet" aria-hidden="true"></canvas>
+<button type="button" id="motionbtn" aria-pressed="false" aria-label="Pause motion">❚❚</button>
+<style>
+#bgnet{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#motionbtn{position:fixed;bottom:16px;left:16px;z-index:20;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--soft);font-size:12px;cursor:pointer;opacity:.75}
+#motionbtn:hover,#motionbtn:focus-visible{opacity:1}
+@media(prefers-reduced-motion:reduce){#motionbtn{display:none}}
+</style>
+<script>
+{const h=document.getElementById('hname');h.innerHTML=h.textContent.trim().split(' ').map((t,i)=>`<span class="w"><span style="--i:${i}">${t}</span></span>`).join(' ');}
+{const links=[...document.querySelectorAll('#gpanel li a')],map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const io=new IntersectionObserver(es=>es.forEach(e=>{const a=map.get(e.target.id);if(a&&e.isIntersecting){links.forEach(l=>l.classList.remove('on'));a.classList.add('on')}}),{rootMargin:'-45% 0px -50% 0px'});
+map.forEach((a,id)=>{const el=document.getElementById(id);if(el)io.observe(el)});}
+{const cv=document.getElementById('bgnet'),ctx=cv.getContext('2d'),btn=document.getElementById('motionbtn'),R=document.documentElement;
+
+const mqD=matchMedia('(prefers-color-scheme: dark)'),mqR=matchMedia('(prefers-reduced-motion: reduce)');
+let W=0,H=0,raf=0,last=0,col='227,197,71',lines=[],off=localStorage.getItem('motion')==='off';
+const dark=()=>{const t=R.dataset.theme;return t?t==='dark':mqD.matches};
+const pal=()=>{col=dark()?'227,197,71':'107,86,9'};
+const build=()=>{const n=W<640?9:15;lines=[];for(let i=0;i<n;i++){const u=i/(n-1);lines.push({y:H*(.06+.9*Math.pow(u,1.12)),a:7+((i*7)%5)*4+u*8,k:(.7+((i*3)%4)*.28)*6.2832/W,k2:(1.9+((i*5)%3)*.5)*6.2832/W,s:(i%2?1:-1)*(.16+((i*3)%4)*.06),o:i*1.7,al:.03+u*.035})}};
+const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);build();draw(performance.now())};
+const draw=t=>{const ph=t/1000;ctx.clearRect(0,0,W,H);ctx.lineWidth=1.1;ctx.lineJoin='round';
+ for(const l of lines){ctx.strokeStyle=`rgba(${col},${l.al.toFixed(3)})`;ctx.beginPath();
+  for(let x=0;x<=W+10;x+=10){const y=l.y+l.a*Math.sin(x*l.k+l.o+ph*l.s)+l.a*.35*Math.sin(x*l.k2+l.o*2-ph*l.s*1.6);x?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+  ctx.stroke()}};
+const loop=t=>{raf=requestAnimationFrame(loop);if(t-last<33)return;last=t;draw(t)};
+const start=()=>{if(!raf&&!off&&!mqR.matches&&!document.hidden){raf=requestAnimationFrame(loop)}};
+const stop=()=>{cancelAnimationFrame(raf);raf=0};
+const ui=()=>{R.classList.toggle('mo',off);btn.setAttribute('aria-pressed',off);btn.setAttribute('aria-label',off?'Play motion':'Pause motion');btn.textContent=off?'▶':'❚❚'};
+pal();size();ui();
+const go=()=>('requestIdleCallback' in window?requestIdleCallback(start):setTimeout(start,300));addEventListener('load',go);
+let rz=0;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(size,120)});
+document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+mqR.addEventListener('change',()=>{stop();start()});
+const re=()=>{pal();draw(performance.now())};mqD.addEventListener('change',re);new MutationObserver(re).observe(R,{attributes:true,attributeFilter:['data-theme']});
+btn.addEventListener('click',()=>{off=!off;localStorage.setItem('motion',off?'off':'on');ui();off?stop():start()});}
+</script>
+<style>
+
+.vy{position:relative;margin:8px 0 80px}
+.vy ol{list-style:none;margin:0;padding:0;display:grid;grid-auto-rows:1fr;position:relative}
+.vy li{position:relative;min-height:104px;display:flex;align-items:center;padding:8px 0}
+.vy-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.vy-svg path{fill:none;stroke-linecap:round}
+.vy-svg .base{stroke:var(--line);stroke-width:3}
+.vy-svg .draw{stroke:var(--ink);stroke-width:3;stroke-dasharray:1;stroke-dashoffset:var(--p,0)}
+.vy-svg .leg{stroke:var(--c);stroke-width:3;opacity:0;transition:opacity .25s,stroke-width .25s}
+.vy-svg .leg{stroke:var(--gl)}.vy-svg .pp{transition:opacity .6s;filter:drop-shadow(0 0 5px var(--g))}.vy-svg .pp circle{fill:var(--g)}
+.vy:has(li:nth-child(1) a:is(:hover,:focus-visible)) .l1{opacity:1;stroke-width:5}.vy:has(li:nth-child(2) a:is(:hover,:focus-visible)) .l2{opacity:1;stroke-width:5}.vy:has(li:nth-child(3) a:is(:hover,:focus-visible)) .l3{opacity:1;stroke-width:5}.vy:has(li:nth-child(4) a:is(:hover,:focus-visible)) .l4{opacity:1;stroke-width:5}.vy:has(li:nth-child(5) a:is(:hover,:focus-visible)) .l5{opacity:1;stroke-width:5}
+.vy li a{position:relative;width:34%;display:flex;flex-direction:column;gap:3px;padding:10px 14px 10px;color:var(--ink);text-decoration:none;border-radius:8px;background:color-mix(in srgb,var(--bg) 88%,transparent)}
+.vy li.r a{margin-left:auto}
+.vy li.l a{margin-right:auto}
+.vy li a:hover,.vy li a:focus-visible{background:color-mix(in srgb,var(--c) 12%,var(--card))}
+.vy li a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.vy em{font:600 12px/1 "IBM Plex Sans Arabic",sans-serif;font-style:normal;color:var(--soft);letter-spacing:.04em}
+.vy b{font:600 19px/1.4 "Alexandria",sans-serif;padding-bottom:.28em}
+.vy .sm{font-size:14.5px;line-height:1.65;color:var(--soft)}
+.vy .dot{position:absolute;left:var(--x);top:50%;width:22px;height:22px;margin:-11px;border-radius:50%;background:var(--bg);border:3px solid var(--gl);transition:background .3s,border-color .3s,transform .25s}
+.vy li.on .dot{border-color:var(--c);background:var(--c)}
+.vy li:has(a:is(:hover,:focus-visible)) .dot{transform:scale(1.35);border-color:var(--c);background:var(--c)}
+.vy li a:hover b,.vy li a:focus-visible b{text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:3px;text-underline-offset:.25em}
+.vy-svg.vm{display:none}
+@media(max-width:760px){
+ .vy-svg.vd{display:none}.vy-svg.vm{display:block;width:24px;inset-inline-start:0;inset-inline-end:auto}
+ .vy li{min-height:0;padding:6px 0}
+ .vy li a,.vy li.r a,.vy li.l a{margin:0;margin-inline-start:36px;width:auto;flex:1}
+ .vy .dot,.vy li .dot{left:auto;inset-inline-start:1px;margin:-11px 0 0 0;transform:translateX(0)}
+ .vy li:has(a:is(:hover,:focus-visible)) .dot{transform:scale(1.3)}
+}
+@media(prefers-reduced-motion:reduce){.vy *{transition:none!important}}
+</style>
+<script>
+(function(){var v=document.querySelector('.vy');if(!v)return;
+var li=[].slice.call(v.querySelectorAll('li')),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,
+X=[62,38,62,38,62],Y=[10,30,50,70,90];
+function geo(){var m=matchMedia('(max-width:760px)').matches,s=v.querySelector(m?'.vm':'.vd'),W=s.clientWidth,H=s.clientHeight;
+s.setAttribute('viewBox','0 0 '+W+' '+H);
+var px=X.map(function(x){return m?12:x*W/100}),py=Y.map(function(y){return y*H/100}),d='M'+px[0]+' 0 L'+px[0]+' '+py[0],L=['M'+px[0]+' 0 L'+px[0]+' '+py[0]];
+for(var i=1;i<5;i++){var a=px[i-1],b=py[i-1],c=px[i],e=py[i],k=(e-b)/2,
+g=m?'M'+a+' '+b+' L'+c+' '+e:'M'+a+' '+b+' C'+a+' '+(b+k)+','+c+' '+(e-k)+','+c+' '+e;L.push(g);d+=' '+g.replace('M','L')}
+s.querySelectorAll('.base,.draw').forEach(function(p){p.setAttribute('d',d)});
+s.querySelectorAll('.leg').forEach(function(p,i){p.setAttribute('d',L[i])})}
+function u(){if(!rm&&!document.documentElement.classList.contains('mo'))return;
+v.style.setProperty('--p',0);li.forEach(function(e){e.classList.add('on')})}
+if(!rm)v.style.setProperty('--p',1);
+geo();addEventListener('scroll',u,{passive:true});addEventListener('resize',function(){geo();u()});u()})();
+</script>
+<script>
+(function(){var R=document.documentElement,$=function(s){return document.querySelector(s)},T=[],raf,dead=false;
+if(!R.classList.contains('pl'))return;
+function at(f,ms){T.push(setTimeout(f,ms))}
+function done(){if(dead)return;dead=true;T.forEach(clearTimeout);cancelAnimationFrame(raf);
+ R.classList.add('in','dn');R.classList.remove('lock');
+ ['#liq','#cl','#nm','#cnt','#bar','#nc'].forEach(function(s){var e=$(s);if(e)e.remove()});
+ setTimeout(function(){R.classList.remove('pl')},2600)}
+function play(){
+ var L=$('#liq'),n=$('#n'),bar=$('#bar'),cnt=$('#cnt'),cl=$('#cl'),W=$('#nmi').querySelectorAll('.w'),
+  NM=$('#nm'),H=innerHeight,WH=70,D=3800,t0=performance.now(),r=$('#nmi').getBoundingClientRect(),cy=cnt.getBoundingClientRect().height/2;
+ at(function(){W[0].classList.add('on')},300);at(function(){W[1].classList.add('on')},750);
+ (function tick(t){var p=Math.min((t-t0)/D,1),e=p<1?1-Math.pow(1-p,1.7):1,sy=H-e*(H+WH);
+  L.style.transform='translateY('+sy+'px)';n.textContent=Math.round(e*100);bar.style.transform='scaleX('+e+')';
+  cnt.classList.toggle('ink',sy<cy);bar.style.color=sy<4?'#141414':'#ebe8e2';
+  NM.classList.toggle('ink',sy+WH/2<(r.top+r.bottom)/2);
+  if(p<1)raf=requestAnimationFrame(tick);else at(split,1500)})(t0);
+ function split(){
+  cl.style.visibility='visible';L.style.display='none';cnt.classList.add('x');bar.style.opacity=0;
+  var hw=document.querySelectorAll('#hname .w'),fs=parseFloat(getComputedStyle($('#hname')).fontSize);
+  W.forEach(function(w,i){if(!hw[i])return;var f=w.getBoundingClientRect(),l=hw[i].getBoundingClientRect();
+   w.style.transform='translate('+(l.left-f.left)+'px,'+(l.top-f.top-.125*fs)+'px) scale('+l.width/f.width+')'});
+  requestAnimationFrame(function(){cl.classList.add('open')});
+  R.classList.add('in');at(done,1000)}
+ ['click','keydown','touchstart','wheel'].forEach(function(ev){addEventListener(ev,done,{once:true,passive:true})})}
+document.fonts.ready.then(function(){if(!dead)requestAnimationFrame(play)});
+at(done,12000);
+})();
+</script>
+<style>
+
+:root{--wv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 8'%3E%3Cpath d='M0 4C10 0 20 0 30 4S50 8 60 4' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E")}
+html{background:var(--bg)}
+#bgnet{background:radial-gradient(90% 60% at 85% 0,light-dark(rgba(185,157,44,.14),rgba(227,197,71,.07)),transparent 70%)}
+h2::after{content:"";display:block;width:84px;height:8px;margin-top:8px;background:var(--gl);-webkit-mask-image:var(--wv);mask-image:var(--wv);-webkit-mask-size:60px 8px;mask-size:60px 8px;-webkit-mask-repeat:repeat-x;mask-repeat:repeat-x}
+.job,.case,.ksa article,.sk>div{position:relative}
+.job::before,.case::before,.ksa article::before,.sk>div::before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--gl);-webkit-mask-image:var(--wv);mask-image:var(--wv);-webkit-mask-size:60px 8px;mask-size:60px 8px;-webkit-mask-repeat:repeat-x;mask-repeat:repeat-x;pointer-events:none;z-index:1}
+@keyframes wvm{to{-webkit-mask-position-x:60px;mask-position-x:60px}}
+.job:hover::before,.case:hover::before,.case.open::before,.ksa article:hover::before,.sk>div:hover::before{animation:wvm 3.2s linear infinite}
+.sk div,.job{border-radius:10px}
+.sk>div{background:var(--card)}
+.job{padding-top:26px}.sk>div,.ksa article{padding-top:24px}
+.mo .job::before,.mo .case::before,.mo .ksa article::before,.mo .sk>div::before{animation:none!important}
+.case h4{color:var(--g)}
+.case .in{padding-top:12px}
+.chips span,.flow span{background:transparent}
+.flow span span{border:0;padding:0;background:none}
+@media(max-width:900px){.route .where{grid-column:2;grid-row:auto}}
+@media(max-width:600px){.case>header::before{grid-row:auto;grid-column:1/-1}.case>header h3{grid-column:1/-1;grid-row:auto}.case>header .tag{grid-column:1;grid-row:auto}.case>header .code{grid-column:2;grid-row:auto;justify-self:end}.case>header{row-gap:4px}}
+@media(prefers-reduced-motion:reduce){.vy-svg .pp{display:none}}
+.mo .vy-svg .pp{display:none}
+</style>
+<script>
+(function(){var v=document.querySelector('.vy');if(!v)return;
+var NS='http://www.w3.org/2000/svg',R=document.documentElement,rmq=matchMedia('(prefers-reduced-motion:reduce)'),mm=matchMedia('(max-width:760px)'),N=16,TT=7500,HD=800,raf=0,vis=true,t0=0,sets={};
+function mk(n,r,op){var c=document.createElementNS(NS,'circle');c.setAttribute('r',r);c.setAttribute('opacity',op);return c}
+['vd','vm'].forEach(function(k){var s=v.querySelector('.'+k);if(!s)return;var g=document.createElementNS(NS,'g');g.setAttribute('class','pp');var tr=[];
+ for(var i=N;i>=1;i--){var q=1-i/N,c=mk(0,(0.9+3.6*q).toFixed(2),(0.5*Math.pow(q,1.3)).toFixed(3));g.appendChild(c);tr[i]=c}
+ var halo=mk(0,13,.22),head=document.createElementNS(NS,'path');head.setAttribute('d','M8 0L-5 -5.5Q-2.5 0 -5 5.5Z');g.appendChild(halo);g.appendChild(head);s.appendChild(g);
+ sets[k]={g:g,tr:tr,halo:halo,head:head,p:s.querySelector('.draw'),len:0,st:null}});
+var LI=[].slice.call(v.querySelectorAll('li'));
+function stops(S){var r=S.p.ownerSVGElement.getBoundingClientRect(),out=[];LI.forEach(function(li){var d=li.querySelector('.dot').getBoundingClientRect(),ty=(d.top+d.height/2-r.top),lo=0,hi=S.len;
+ for(var j=0;j<22;j++){var m=(lo+hi)/2;if(S.p.getPointAtLength(m).y<ty)lo=m;else hi=m}out.push(hi)});return out}
+function ease(x){return .5-.5*Math.cos(Math.PI*x)}
+function on(){return vis&&!document.hidden&&!rmq.matches&&!R.classList.contains('mo')}
+function frame(now){raf=0;if(!on())return;
+ var k=mm.matches?'vm':'vd',S=sets[k];if(!S)return;
+ if(!S.len)S.len=S.p.getTotalLength();if(!S.len){raf=requestAnimationFrame(frame);return}
+ var seg=TT+HD,cyc=2*seg,t=(now-t0)%cyc,dir=t<seg?1:-1,u=(dir>0?t:t-seg)/seg,me=TT/seg,mv=u<me,e=mv?ease(u/me):1,pos=dir>0?e:1-e;
+ S.g.style.opacity=mv?1:.15;
+ if(!S.st)S.st=stops(S);v.style.setProperty('--p',(1-pos).toFixed(4));
+ LI.forEach(function(li,i){li.classList.toggle('on',pos*S.len>=S.st[i]-2)});
+ var pt=S.p.getPointAtLength(pos*S.len);var p2=S.p.getPointAtLength(Math.min(S.len,Math.max(0,pos*S.len+dir*3)));if(Math.abs(p2.x-pt.x)+Math.abs(p2.y-pt.y)>.01)S.ang=Math.atan2(p2.y-pt.y,p2.x-pt.x)*180/Math.PI;var ang=S.ang||90;S.head.setAttribute('transform','translate('+pt.x+' '+pt.y+') rotate('+ang+')');S.halo.setAttribute('cx',pt.x);S.halo.setAttribute('cy',pt.y);
+ for(var i=1;i<=N;i++){var p=Math.min(1,Math.max(0,pos-dir*i*.0085)),q=S.p.getPointAtLength(p*S.len);S.tr[i].setAttribute('cx',q.x);S.tr[i].setAttribute('cy',q.y)}
+ raf=requestAnimationFrame(frame)}
+function kick(){if(!raf&&on()){raf=requestAnimationFrame(frame)}}
+function stale(){for(var k in sets){sets[k].len=0;sets[k].st=null}}
+addEventListener('resize',function(){stale();kick()});
+document.addEventListener('visibilitychange',kick);rmq.addEventListener('change',kick);
+new MutationObserver(kick).observe(R,{attributes:true,attributeFilter:['class']});
+if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es.some(function(e){return e.isIntersecting});if(vis)kick()},{rootMargin:'100px'}).observe(v);
+t0=performance.now();setTimeout(function(){stale();kick()},400);addEventListener('load',function(){stale();kick()})})();
+(function(){var r=document.querySelector('.route');if(!r||!('IntersectionObserver' in window))return;
+new IntersectionObserver(function(es){es.forEach(function(e){r.classList.toggle('run',e.isIntersecting&&e.intersectionRect.height>=Math.min(e.boundingClientRect.height*.5,innerHeight*.35))})},{threshold:[0,.1,.2,.3,.4,.5,.6,.7,.8,.9,1]}).observe(r)})();
+</script>
+<style>
+
+@property --lv{syntax:'<length>';inherits:false;initial-value:-7px}
+@property --wx{syntax:'<length>';inherits:false;initial-value:0px}
+:root{--wf:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 8'%3E%3Cpath d='M0 4C4 0 8 0 12 4S20 8 24 4V8H0Z'/%3E%3C/svg%3E");--wfg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 10'%3E%3Cpath fill='%23e3c547' d='M0 5C7 0 13 0 20 5S33 10 40 5V10H0Z'/%3E%3C/svg%3E");--w6:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 70'%3E%3Cpath d='M0 38C100 6 200 6 300 38S500 70 600 38V70H0Z'/%3E%3C/svg%3E")}
+
+#cases{color-scheme:dark;background:#0a0c13;color:#ebe8e2}
+#cases a{color:var(--ink)}
+#cases .vy li a{color:var(--ink)}
+#study{background:var(--bg);border-top:0}
+#flow{background:var(--bg);border-top:0}
+footer{background:var(--bg);padding-top:40px}
+
+#experience,#flow,#skills,#cases,#study,#contact,footer{position:relative;margin-top:48px}
+#experience::before,#flow::before,#skills::before,#cases::before,#study::before,#contact::before,footer::before{content:"";position:absolute;left:0;right:0;top:-40px;height:70px;background:inherit;-webkit-mask-image:var(--w6);mask-image:var(--w6);-webkit-mask-size:600px 70px;mask-size:600px 70px;-webkit-mask-repeat:repeat-x;mask-repeat:repeat-x;pointer-events:none;z-index:2;animation:wse 40s linear infinite}
+@keyframes wse{to{-webkit-mask-position-x:600px;mask-position-x:600px}}
+.mo #experience::before,.mo #flow::before,.mo #skills::before,.mo #cases::before,.mo #study::before,.mo #contact::before,.mo footer::before{animation:none}
+
+.case>header{padding:18px 22px 12px}
+.case>header::before{font-size:clamp(64px,9vw,112px);line-height:1;padding-bottom:.12em;--lv:-7px;--wx:0px;-webkit-text-stroke:1.5px var(--g);background:var(--wfg) var(--wx) calc(100% - var(--lv) + 5px)/40px 10px repeat-x,linear-gradient(var(--gf),var(--gf)) 0 100%/100% max(var(--lv),0px) no-repeat;-webkit-background-clip:text;background-clip:text;transition:--lv 1.8s cubic-bezier(.77,0,.18,1)}
+.case:hover>header::before,.case.open>header::before{background-size:40px 10px,100% max(var(--lv),0px)}
+.case.filled>header::before,.case.open>header::before{--lv:1.3em}
+.case.open>header::before{animation:wxd 3s linear infinite}
+@keyframes wxd{to{--wx:40px}}
+.mo .case.open>header::before{animation:none}
+.case>header .tag{color:var(--soft)}
+.case .in{padding-top:6px}.case .in>div>h4:first-child,.case .in>h4:first-child{margin-top:8px}
+
+.route.run .dot::before{animation-composition:replace}
+@keyframes rwv{to{-webkit-mask-position:24px 0,0 7px;mask-position:24px 0,0 7px}}
+@media(max-width:900px){
+ .route::after{display:block;top:0;bottom:0;inset-inline:auto;inset-inline-start:22px;width:4px;height:auto;transform:scaleY(0);transform-origin:50% 0}
+ .route.run::after{animation:rlv 16s linear infinite}
+}
+.mo .route.run::after{animation:none!important}
+
+#wl{position:fixed;top:0;right:0;bottom:0;width:4px;z-index:25;background:color-mix(in srgb,var(--ink) 10%,transparent);pointer-events:none}
+#wl i{position:absolute;left:0;right:0;bottom:0;height:100%;background:var(--gl);transform:translateY(calc((1 - var(--wl,0))*100%));border-radius:2px 2px 0 0;box-shadow:0 -4px 12px var(--gl)}
+#wlc{position:fixed;right:14px;bottom:14px;z-index:25;font:700 13px/1 "Alexandria",sans-serif;direction:ltr;color:#fff;mix-blend-mode:difference;pointer-events:none;font-variant-numeric:tabular-nums}
+@media(max-width:760px){#wlc{display:none}#wl{width:3px}}
+
+@media(max-width:760px){.band{padding-top:76px}}
+@keyframes rlv{0%{transform:scaleY(0)}4.375%{transform:scaleY(var(--p0,0))}13.125%{transform:scaleY(var(--p1,0))}21.875%{transform:scaleY(var(--p2,0))}30.625%{transform:scaleY(var(--p3,0))}39.375%{transform:scaleY(var(--p4,0))}48.125%{transform:scaleY(var(--p5,0))}56.875%{transform:scaleY(var(--p6,0))}65.625%{transform:scaleY(var(--p7,0))}74.375%{transform:scaleY(var(--p8,0))}88.75%{transform:scaleY(var(--p8,0))}95.625%,100%{transform:scaleY(0)}}
+.route.run li:nth-child(1) .dot::before{animation:rf0 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(2) .dot::before{animation:rf1 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(3) .dot::before{animation:rf2 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(4) .dot::before{animation:rf3 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(5) .dot::before{animation:rf4 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(6) .dot::before{animation:rf5 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(7) .dot::before{animation:rf6 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(8) .dot::before{animation:rf7 16.0s infinite,rwv 1.4s linear infinite}
+.route.run li:nth-child(9) .dot::before{animation:rf8 16.0s infinite,rwv 1.4s linear infinite}
+</style>
+<div id="wl" aria-hidden="true"><i></i></div><div id="wlc" aria-hidden="true">0%</div>
+<script>
+(function(){var w=document.getElementById('wl'),c=document.getElementById('wlc'),R=document.documentElement,tk=0;
+function u(){tk=0;var m=document.documentElement.scrollHeight-innerHeight,p=m>0?Math.min(1,Math.max(0,scrollY/m)):0;w.style.setProperty('--wl',p.toFixed(4));c.textContent=Math.round(p*100)+'%'}
+addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(u)},{passive:true});addEventListener('resize',u);u()})();
+(function(){var cs=[].slice.call(document.querySelectorAll('.case'));if(!('IntersectionObserver' in window)){cs.forEach(function(c){c.classList.add('filled')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('filled');io.unobserve(e.target)}})},{threshold:.35});cs.forEach(function(c){io.observe(c)})})();
+(function(){var r=document.querySelector('.route');if(!r)return;var mq=matchMedia('(max-width:900px)');
+function g(){if(!mq.matches){r.style.removeProperty('--p0');return}var H=r.getBoundingClientRect(),T=r.getBoundingClientRect().top,h=H.height;r.querySelectorAll('.dot').forEach(function(d,i){var b=d.getBoundingClientRect();r.style.setProperty('--p'+i,((b.top+b.height/2-T)/h).toFixed(4))})}
+g();addEventListener('resize',g);addEventListener('load',g);if(document.fonts)document.fonts.ready.then(g)})();
+</script>
+<style>
+/* left-to-right adjustments */
+.topbar{justify-content:flex-start}.logo{order:-1}
+#nmi{font-size:clamp(34px,9.6vw,150px)}
+.hero2 h1{font-size:clamp(38px,8vw,112px)}
+#bar,.meter i{transform-origin:left center}
+.route::after{transform-origin:0 50%}
+@media(max-width:900px){.route::after{transform-origin:50% 0}}
+.ct a:hover,.ct a:focus-visible{transform:translateX(12px)}
+html.anim #skills li{transform:translateX(-18px)}html.anim #skills.go li{transform:none}
+</style>
+</body>
+</html>
