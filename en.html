@@ -13,6 +13,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/png" sizes="180x180" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="alternate" hreflang="ar" href="https://rqi6.github.io/khaled-alrayqi/">
 <link rel="alternate" hreflang="en" href="https://rqi6.github.io/khaled-alrayqi/en.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -84,7 +87,9 @@ if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduc
 
 <style>
 .topbar{display:flex;justify-content:flex-end;align-items:flex-start;gap:16px;padding:28px max(5vw,16px) 0;max-width:1340px;margin:0 auto}
-.logo{flex:none;width:56px;height:56px;background:#e3c547;color:#0e1018;display:grid;place-items:center;font:700 30px/1 "Alexandria",sans-serif;text-decoration:none}
+.logo{flex:none;width:56px;height:56px;background:#e3c547;color:#0e1018;display:grid;place-items:center}.logo svg{width:40px;height:40px}
+@media(max-width:760px){.topbar .logo{width:48px;height:48px}.logo svg{width:34px;height:34px}.topbar .lang{height:48px}}
+footer svg{width:24px;height:24px;vertical-align:-6px;margin-inline-end:10px}
 .topbar a.logo{color:#0e1018 !important}
 .lang{height:56px;padding:0 20px;display:flex;align-items:center;border:1px solid var(--line);border-radius:28px;font-weight:500;text-decoration:none}.topbar a.lang{color:var(--ink)}
 .hero2{position:relative;overflow:hidden;padding:clamp(48px,8vw,120px) max(5vw,16px) 0;max-width:1340px;margin:0 auto}
@@ -107,7 +112,7 @@ if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduc
 </style>
 <div class="topbar">
  <a class="lang" href="index.html" hreflang="ar" lang="ar">العربية</a>
- <a class="logo" href="#" aria-label="Khaled Al-Rayqi, top of page">K</a>
+ <a class="logo" href="#" aria-label="Khaled Al-Rayqi, top of page"><svg viewBox="4 8 88 84" aria-hidden="true"><path fill="currentColor" d="M8 12H31V37.74L20.34 50.14L31 61.36V88H8Z"/><path fill="currentColor" d="M26 50L53.18 18.4Q58.68 12 66.68 12H67A23 23 0 0 1 67 58H56.6L85.1 88H62.1ZM49.3 45H67A10 10 0 0 0 67 25H66.5Z"/></svg></a>
 </div>
 <header class="hero2">
  <h1 id="hname">Khaled Al-Rayqi</h1>
@@ -636,7 +641,7 @@ footer{padding:18px max(5vw,16px);font-size:14px;color:var(--soft);text-align:ce
   <a href="https://www.linkedin.com/in/khaled-alrayqi"><small>LinkedIn</small><b class="en">in/khaled-alrayqi</b><i>→</i></a>
  </div>
 </div></section>
-<footer>Khaled Al-Rayqi · 2026<span id="vc" hidden></span></footer>
+<footer><svg viewBox="4 8 88 84" aria-hidden="true"><path fill="currentColor" d="M8 12H31V37.74L20.34 50.14L31 61.36V88H8Z"/><path fill="currentColor" d="M26 50L53.18 18.4Q58.68 12 66.68 12H67A23 23 0 0 1 67 58H56.6L85.1 88H62.1ZM49.3 45H67A10 10 0 0 0 67 25H66.5Z"/></svg>Khaled Al-Rayqi · 2026<span id="vc" hidden></span></footer>
 <script>
 
 (function(){var K='/rq7a587d/e98967cceb',U='https://abacus.jasoncameron.dev',o={referrerPolicy:'no-referrer'};
