@@ -13,6 +13,15 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<script>
+
+(function(){if(!/^(rqi6\.github\.io|127\.0\.0\.1)$/.test(location.hostname))return;
+var en=document.documentElement.lang==='en',q=location.search+location.hash;
+try{if(en){localStorage.setItem('lang','en');history.replaceState(null,'','./'+q)}
+else if(localStorage.getItem('lang')==='en'){location.replace('en.html'+q);return}
+document.addEventListener('click',function(e){var a=e.target.closest('a[hreflang]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+e.preventDefault();localStorage.setItem('lang',en?'ar':'en');location.replace(en?'./':'en.html')})}catch(_){}})();
+</script>
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" sizes="180x180" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
