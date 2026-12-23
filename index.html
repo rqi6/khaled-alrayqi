@@ -587,6 +587,24 @@ h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:18px}
 </div></section>
 
 <style>
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:18px}
+.cert{display:block;margin:0;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);transition:transform .35s,border-color .35s}
+.cert img{display:block;width:100%;height:auto;aspect-ratio:1320/918;object-fit:cover;background:#fff}
+.cert figcaption{padding:14px 16px 16px}
+.cert b{display:block;font:600 18px/1.4 "Alexandria",sans-serif}
+.cert small{display:block;margin-top:4px;font-size:14px;color:var(--soft);line-height:1.6}
+.cert:hover,.cert:focus-visible{transform:translateY(-4px);border-color:var(--g);outline:none}
+@media(prefers-reduced-motion:reduce){.cert{transition:none}.cert:hover{transform:none}}
+</style>
+<section class="band" id="certs"><div class="wrap">
+ <h2>الشهادات</h2>
+ <div class="certs">
+  <a class="cert" href="certs/go-telecom.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="certs/go-telecom.jpg" alt="شهادة شكر وتقدير من GO Telecom لإتمام برنامج التدريب التعاوني" loading="lazy" width="1320" height="917"><figcaption><b>شهادة شكر وتقدير · <span class="en">GO Telecom</span></b><small>إتمام برنامج التدريب التعاوني في إدارة سلسلة الإمداد، من 14 يونيو إلى 1 سبتمبر 2026</small></figcaption></figure></a>
+  <a class="cert" href="certs/kau-excellence.jpg" target="_blank" rel="noopener"><figure style="margin:0"><img src="certs/kau-excellence.jpg" alt="شهادة تفوق من جامعة الملك عبدالعزيز" loading="lazy" width="1320" height="918"><figcaption><b>شهادة تفوق · جامعة الملك عبدالعزيز</b><small>تقدير «ممتاز» في العام الجامعي 2024–2025، من عمادة شؤون الطلاب</small></figcaption></figure></a>
+ </div>
+</div></section>
+
+<style>
 #contact{background:var(--sea);color:#fff}
 #contact h2{color:#fff}
 .ct{border-top:1px solid rgba(255,255,255,.25)}
@@ -702,7 +720,8 @@ addEventListener('hashchange',byHash);byHash();}
   <li style="--i:4"><a href="#study"><small>05</small>الدراسة</a></li>
   <li style="--i:5"><a href="#ksa"><small>06</small>السوق السعودي</a></li>
   <li style="--i:6"><a href="#about"><small>07</small>نبذة والتعليم</a></li>
-  <li style="--i:7"><a href="#contact"><small>08</small>تواصل</a></li>
+  <li style="--i:7"><a href="#certs"><small>08</small>الشهادات</a></li>
+  <li style="--i:8"><a href="#contact"><small>09</small>تواصل</a></li>
  </ul>
  <div class="gfoot">
   <span class="gavail"><b></b>متاح للعمل 2027</span>
